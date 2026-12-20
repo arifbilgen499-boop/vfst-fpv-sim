@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="tr">
+<html lang="tr" data-version="5.2.7">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VFST FPV Sim 5.2.7 — Windows için drone yarış simülatörü</title>
 <meta name="description" content="Kendi pistini tasarla, kumandanı bağla ve arkadaşlarınla yarış. VFST FPV Sim 5.2.7 sürümünü Windows için indir.">
@@ -25,25 +25,25 @@ dialog video,dialog img{display:block;width:100%;max-height:calc(95dvh - 64px);a
 @media(max-width:650px){#sim .row{flex-direction:column;align-items:flex-start}.tracks button{font-size:14px;padding:10px 8px}}
 </style>
 <header><a class="brand" href="#" aria-label="VFST FPV Sim"><svg viewBox="0 0 168 48" aria-hidden="true"><path fill="#ff5034" d="M0 3h15l5 26L40 3h17L24 45H10Z"/><path fill="white" d="M58 3h34l-4 11H67l-2 5h18l-4 11H61l-6 15H41ZM95 3h36l-4 11h-23l-2 5h21l-10 26H77l4-11h23l2-5H85ZM134 3h34l-4 11h-10l-12 31h-14l12-31h-10Z"/></svg>FPV SIM</a>
-<nav><a href="#sim">Simülatör</a><a href="#guide">Pilot rehberi</a><a href="https://github.com/arifbilgen499-boop/vfst-updates/releases/tag/v5.2.7">Sürüm notları ↗</a></nav>
+<nav><a href="#sim">Simülatör</a><a href="#guide">Pilot rehberi</a><a id="notes" href="https://github.com/arifbilgen499-boop/vfst-updates/releases/tag/v5.2.7">Sürüm notları ↗</a></nav>
 <a class="cta" href="https://github.com/arifbilgen499-boop/vfst-updates/releases/download/v5.2.7/VFST-FPV-Sim-5.2.7.exe">Oyunu indir ↓</a></header>
 <main><div class="hero"><div class="tag">Windows için FPV yarış simülatörü</div>
 <h1>VFST<span>FPV SIM</span></h1>
 <p>Kumandanı bağla, kendi pistini tasarla ve arkadaşlarınla üç tur boyunca en iyi çizgiyi kovala.</p>
 <div class="acts" id="download"><a class="cta" href="https://github.com/arifbilgen499-boop/vfst-updates/releases/download/v5.2.7/VFST-FPV-Sim-5.2.7.exe">Windows için indir <b>↓</b></a><button class="play">Uçuşu izle</button></div>
-<small>5.2.7 &nbsp; / &nbsp; WINDOWS x64 &nbsp; / &nbsp; EXE · 285 MB</small><div class="counter">ARIFPV &nbsp; / &nbsp; TRYNA İMPROVE</div></div>
+<small><span id="release">5.2.7</span> &nbsp; / &nbsp; WINDOWS x64 &nbsp; / &nbsp; EXE · <span id="size">285 MB</span></small><div class="counter">ARIFPV &nbsp; / &nbsp; TRYNA İMPROVE</div></div>
 <section id="sim"><div class="row"><h2>Pistlerden görüntüler</h2><div class="switches"><button aria-label="Önceki">←</button><button aria-label="Sonraki">→</button></div></div>
 <div class="tracks" role="group" aria-label="Pist seç">
 <button aria-pressed="true">AriFpv Tryna İmprove</button><button aria-pressed="false">Arifpv Training place</button></div>
 <div class="feature"><button id="zoom" aria-label="Görüntüyü büyüt"><img id="scene" src="tryna-5.jpg" alt="AriFpv Tryna İmprove pistinde 01 ve 02 numaralı gate’ler"></button>
 <div aria-live="polite"><div class="counter" id="count">01 / 08</div><h3>Makarna</h3><p id="caption">Yeşil 01’den geç, takla atıp yanındaki 02’ye aynı yönden gir.</p><a href="#guide">Pilot rehberine geç ↘</a></div></div></section>
 <section id="guide"><h2>Pilot rehberi</h2>
-<details open><summary>Oyunu nasıl açarım?</summary><p>İndirdiğin <strong>VFST-FPV-Sim-5.2.7.exe</strong> dosyasına çift tıkla. Python kurulumu gerekmez. Oyun zaten kuruluysa ana menüde <strong>Update 5.2.7</strong> düğmesine bas. Düğme görünmüyorsa <kbd>U</kbd> ile güncellemeyi kontrol et.</p></details>
+<details open><summary>Oyunu nasıl açarım?</summary><p>İndirdiğin <strong id="filename">VFST-FPV-Sim-5.2.7.exe</strong> dosyasına çift tıkla. Python kurulumu gerekmez. Oyun zaten kuruluysa ana menüde <strong id="update">Update 5.2.7</strong> düğmesine bas. Düğme görünmüyorsa <kbd>U</kbd> ile güncellemeyi kontrol et.</p></details>
 <details><summary>Kumanda nasıl atanır?</summary><p>USB kumandanı joystick modunda bağla. Settings → Controller menüsünden cihazını seç. Assign Sticks ile dört ekseni ata ve gaz yönünü kontrol et.</p></details>
-<details><summary>5.2.7’de neler değişti?</summary><p>Tracks menüsünde <strong>AriFpv Tryna İmprove</strong> ve <strong>Arifpv Training place</strong> pistlerini bulabilirsin. Kendi tasarımların da korunur. Tek bayraklarda gösterilen taraftan 10 metreye kadar geniş dönebilirsin. Gate’lerden yere yakın geçtiğinde de geçiş sayılır.</p></details>
+<details><summary>Pistler ve gate geçişleri nasıl çalışıyor?</summary><p>Tracks menüsünde <strong>AriFpv Tryna İmprove</strong> ve <strong>Arifpv Training place</strong> pistlerini bulabilirsin. Kendi tasarımların da korunur. Tek bayraklarda gösterilen taraftan 10 metreye kadar geniş dönebilirsin. Gate’lerden yere yakın geçtiğinde de geçiş sayılır.</p></details>
 <details><summary>İkinci katı nasıl kurarım?</summary><p>Track Editor içinde Platform seçip zemine tıkla. Sağ tıkla yerleştirmeyi bitir. Ground gap ile yüksekliği, Tilt ile eğimi ayarla. Duvarı yatay yapmak için 90° seç. Tunnel ve Ramp ile geçişleri kur, Test flight ile dene. Save copy asıl pistini korur.</p></details>
 <details><summary>Gate’lere logo nasıl eklenir?</summary><p>Track Editor → Gate logo ile PNG, JPEG veya WebP dosyanı seç. Görsel en fazla 16 megapiksel olabilir. Pistini paylaştığında odadaki pilotlar da küçük logo kopyasını görür.</p></details>
-<details><summary>Arkadaşlarımla nasıl yarışırım?</summary><p>Play online bölümünde bir oda aç ve davet kodunu arkadaşlarına gönder. Kendi pistin için My tracks listesini kullan. Aynı gate geçiş kurallarıyla yarışmak için tüm pilotlar 5.2.7’ye geçsin. Oda sahibi yarış boyunca çevrimiçi kalmalı.</p></details></section></main>
+<details><summary>Arkadaşlarımla nasıl yarışırım?</summary><p>Play online bölümünde bir oda aç ve davet kodunu arkadaşlarına gönder. Kendi pistin için My tracks listesini kullan. Aynı gate geçiş kurallarıyla yarışmak için tüm pilotlar son sürüme geçsin. Oda sahibi yarış boyunca çevrimiçi kalmalı.</p></details></section></main>
 <footer><strong>VFST FPV SIM</strong><a href="https://github.com/arifbilgen499-boop/vfst-updates/releases">GitHub Releases ↗</a><a href="#">Başa dön ↑</a></footer>
 <dialog aria-label="VFST FPV Sim medya oynatıcısı">
 <div class="bar"><button data-id="1" aria-pressed="true">Uçuş 01<span>0:59</span></button><button data-id="2" aria-pressed="false">Uçuş 02<span>1:10</span></button><button class="close">Kapat ×</button></div>
@@ -84,4 +84,45 @@ tabs.forEach(t=>t.onclick=()=>play(t.dataset.id));
 film.onended=()=>{if(dlg.open&&tabs[0].ariaPressed==='true')play('2')};
 q('.play').onclick=()=>play('1');q('#zoom').onclick=()=>openMedia(false);
 q('.close').onclick=()=>dlg.close();dlg.onclose=()=>{film.pause();film.removeAttribute('src');film.load()}
+</script>
+<script>
+(()=>{
+ const repo='arifbilgen499-boop/vfst-updates', base='https://github.com/'+repo+'/releases/';
+ const root=document.documentElement;
+ function newer(v,old){
+   const a=v.split('.').map(Number), b=old.split('.').map(Number);
+   for(let i=0;i<3;i++)if(a[i]!==b[i])return a[i]>b[i];
+   return false;
+ }
+ function show(r){
+   if(!r||r.draft!==false||r.prerelease!==false||!/^v\d{1,5}\.\d{1,5}\.\d{1,5}$/.test(r.tag_name)||!Array.isArray(r.assets))return;
+   const v=r.tag_name.slice(1), old=root.dataset.version;
+   if(!newer(v,old))return;
+   const file='VFST-FPV-Sim-'+v+'.exe', link=base+'download/v'+v+'/'+file;
+   const asset=r.assets.find(a=>a.name===file&&a.state==='uploaded'&&a.browser_download_url===link&&Number.isSafeInteger(a.size)&&a.size>0);
+   if(!asset)return;
+   document.querySelectorAll('a.cta').forEach(a=>a.href=link);
+   document.querySelector('#notes').href=base+'tag/v'+v;
+   document.querySelector('#release').textContent=v;
+   document.querySelector('#size').textContent=Math.ceil(asset.size/1000000)+' MB';
+   document.querySelector('#filename').textContent=file;
+   document.querySelector('#update').textContent='Update '+v;
+   document.title=document.title.replace(old,v);
+   const meta=document.querySelector('meta[name="description"]');
+   meta.content=meta.content.replace(old,v);
+   root.dataset.version=v;
+ }
+ let last=0;
+ async function refresh(){
+   if(Date.now()-last<120000||document.hidden)return;
+   last=Date.now();
+   try{
+     const res=await fetch('https://api.github.com/repos/'+repo+'/releases/latest',{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(8000)});
+     if(res.ok)show(await res.json());
+   }catch{/* The publisher also embeds the last verified download in the HTML. */}
+ }
+ refresh();
+ document.addEventListener('visibilitychange',refresh);
+ setInterval(refresh,300000);
+})();
 </script></html>
