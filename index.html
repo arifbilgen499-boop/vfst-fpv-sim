@@ -5,11 +5,22 @@
 <meta name="description" content="Kendi pistini tasarla, kumandanı bağla ve arkadaşlarınla yarış. VFST FPV Sim 5.2.7 sürümünü Windows için indir.">
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#101114;color:#f5f5f1;font:17px/1.55 'Segoe UI',sans-serif;--r:#ff5034;--pad:max(6vw,(100vw - 1420px)/2)}a{color:inherit;text-decoration:none}button{color:inherit;background:none;font:inherit;cursor:pointer;border:0}button:hover,nav a:hover,footer a:hover{color:var(--r)}header,footer,nav,.row,.acts{display:flex;align-items:center;gap:32px}header,footer,.row{justify-content:space-between}header,footer{padding:18px var(--pad)}header{background:#0a0b0d;font-size:15px;font-weight:650;border-bottom:1px solid #fff2}.brand{display:flex;gap:15px;align-items:center;font:bold italic 18px Arial;white-space:nowrap}svg{width:112px;height:36px}.cta{display:inline-flex;align-items:center;justify-content:center;gap:22px;background:var(--r);color:#0b0b0a;font-weight:800;padding:16px 26px;clip-path:polygon(0 0,100% 0,100% 77%,94% 100%,0 100%)}.cta:hover{background:#fff;color:#111}header .cta{padding:9px 20px}
-.hero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(74px,8vw,140px) var(--pad) 72px;background:#090c14}.hero:before,.hero:after{content:"";position:absolute;inset:0;z-index:-1}.hero:before{background:url(night.png) center 52% /cover;inset:-23% -46% -23% 0}.hero:after{background:linear-gradient(90deg,#090b0fee 3%,#0a0b10f5 31%,transparent 75%),linear-gradient(0deg,#090b10,transparent 34%,transparent 76%,#090b1080)}
+.hero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(74px,8vw,140px) var(--pad) 72px;background:#090c14}.hero:before,.hero:after{content:"";position:absolute;inset:0;z-index:-1}.hero:before{background:url(tryna-0.jpg) center 52% /cover;inset:-23% -46% -23% 0}.hero:after{background:linear-gradient(90deg,#090b0fee 3%,#0a0b10f5 31%,transparent 75%),linear-gradient(0deg,#090b10,transparent 34%,transparent 76%,#090b1080)}
 .tag,small,.counter{font:600 13px/1.4 Consolas,monospace;letter-spacing:1.6px;text-transform:uppercase}.tag{color:var(--r)}.tag:before{content:"";display:inline-block;width:24px;height:12px;transform:skew(-25deg);background:repeating-linear-gradient(90deg,var(--r) 0 5px,transparent 5px 8px);margin-right:12px}
 h1,h2,h3{margin:0;font-family:'Arial Black',Arial,sans-serif;font-weight:1000;line-height:.88;letter-spacing:-.065em}h1{font-size:clamp(92px,11vw,182px);margin:28px 0 26px;transform:skew(-10deg);width:fit-content}h1 span{display:block;color:var(--r);font-size:.73em}.hero p{max-width:460px;font-size:20px;text-wrap:balance;color:#e6e7e9}.acts{margin:32px 0 12px;gap:20px}.play{font-weight:650}.play:before{content:"▶";margin-right:12px}small{color:#adb0b8;font-size:11px}.hero .counter{position:absolute;bottom:37px;right:var(--pad);color:white}
 section{padding:76px var(--pad)}h2{font-size:clamp(35px,4.5vw,74px);line-height:1.05;letter-spacing:-.055em}section .tag{margin-bottom:14px}.switches{display:flex;gap:4px}.switches button{font-size:25px;border:1px solid #ffffff50;padding:6px 18px}.feature{margin-top:40px;display:grid;grid-template-columns:1.9fr 1fr;align-items:center;gap:5vw}.feature img{width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:#08090b}.feature button{border:0;padding:0;cursor:zoom-in}h3{font-size:clamp(28px,3vw,48px);letter-spacing:-.045em;line-height:1.06;margin:20px 0}.feature p{color:#bec2ca}.counter{color:var(--r)}#guide{background:#ebece8;color:#111319}details{border-bottom:1px solid #0003;padding:21px 0}summary{font-size:21px;font-weight:700;cursor:pointer}details p{max-width:850px}#guide h2{margin-bottom:32px}footer{font-size:14px}dialog{width:min(95%,1350px);padding:0;border:0;background:#090a0b;color:white}dialog::backdrop{background:#000d}dialog video,dialog img{width:100%;max-height:82vh;object-fit:contain}dialog button{display:block;margin:4px 12px 4px auto}
 @media(max-width:800px){nav{display:none}.feature{grid-template-columns:1fr}.hero:before{inset:0 -65%;background-position:52% center}.hero:after{background:linear-gradient(0deg,#090b0f 0%,#090b0fe6 60%,#090b0f44)}.hero{padding-top:188px;padding-bottom:39px}.hero .counter{display:none}.hero p{font-size:17px}header .brand{font-size:0;gap:0}header .cta{font-size:14px}.row,.acts,footer{gap:12px;flex-wrap:wrap}.cta{padding:14px;font-size:15px;gap:10px}.play{font-size:14px}section{padding-block:48px}.feature{margin-top:20px}.switches button{font-size:18px}footer{padding-block:30px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.play{display:inline-flex;align-items:center;min-height:46px;padding:0 10px}.play:before{color:var(--r)}
+dialog{padding:0;width:min(96vw,1200px,calc((95dvh - 64px)*1.77));max-width:96vw}
+.bar{display:flex;align-items:center;gap:6px;background:#14161a;padding:8px}
+.bar button{font-size:16px;font-weight:650;margin:0;padding:10px 15px}
+.bar .close{margin-left:auto;color:#ddd}
+.bar [aria-pressed=true]{color:#111;background:var(--r)}
+.bar span{font:13px Consolas,monospace;margin-left:10px}
+dialog video,dialog img{display:block;width:100%;max-height:calc(95dvh - 64px);aspect-ratio:16/9;object-fit:contain;background:black}
+[hidden]{display:none!important}
+@media(max-width:560px){.bar button{font-size:14px;padding:10px}.bar span{display:none}.hero .acts{gap:4px}.play{padding:0 6px}}
 </style>
 <header><a class="brand" href="#" aria-label="VFST FPV Sim"><svg viewBox="0 0 168 48" aria-hidden="true"><path fill="#ff5034" d="M0 3h15l5 26L40 3h17L24 45H10Z"/><path fill="white" d="M58 3h34l-4 11H67l-2 5h18l-4 11H61l-6 15H41ZM95 3h36l-4 11h-23l-2 5h21l-10 26H77l4-11h23l2-5H85ZM134 3h34l-4 11h-10l-12 31h-14l12-31h-10Z"/></svg>FPV SIM</a>
 <nav><a href="#sim">Simülatör</a><a href="#guide">Pilot rehberi</a><a href="https://github.com/arifbilgen499-boop/vfst-updates/releases/tag/v5.2.7">Sürüm notları ↗</a></nav>
@@ -18,10 +29,10 @@ section{padding:76px var(--pad)}h2{font-size:clamp(35px,4.5vw,74px);line-height:
 <h1>VFST<span>FPV SIM</span></h1>
 <p>Kumandanı bağla, kendi pistini tasarla ve arkadaşlarınla üç tur boyunca en iyi çizgiyi kovala.</p>
 <div class="acts" id="download"><a class="cta" href="https://github.com/arifbilgen499-boop/vfst-updates/releases/download/v5.2.7/VFST-5.2.7-Friends.zip">Windows için indir <b>↓</b></a><button class="play">Uçuşu izle</button></div>
-<small>5.2.7 &nbsp; / &nbsp; WINDOWS x64 &nbsp; / &nbsp; ZIP · 285 MB</small><div class="counter">01 &nbsp; / &nbsp; GECE UÇUŞU</div></div>
-<section id="sim"><div class="tag">Oyun içinden</div><div class="row"><h2>Pistten görüntüler</h2><div class="switches"><button aria-label="Önceki">←</button><button aria-label="Sonraki">→</button></div></div>
-<div class="feature"><button id="zoom" aria-label="Görüntüyü büyüt"><img id="scene" src="editor.png" alt="Katlı pist editörü"></button>
-<div aria-live="polite"><div class="counter" id="count">01 / 03</div><h3>Katlı pistler</h3><p id="caption">Tünelin üstüne ikinci bir hat kur. Rampanın eğimini, platformun yüksekliğini ve kapılardaki logoyu kendi pistine göre ayarla.</p><a href="#guide">Pilot rehberine geç ↘</a></div></div></section>
+<small>5.2.7 &nbsp; / &nbsp; WINDOWS x64 &nbsp; / &nbsp; ZIP · 285 MB</small><div class="counter">ARIFPV &nbsp; / &nbsp; TRYNA İMPROVE</div></div>
+<section id="sim"><div class="tag">AriFpv Tryna İmprove</div><div class="row"><h2>Pistten görüntüler</h2><div class="switches"><button aria-label="Önceki">←</button><button aria-label="Sonraki">→</button></div></div>
+<div class="feature"><button id="zoom" aria-label="Görüntüyü büyüt"><img id="scene" src="tryna-5.jpg" alt="AriFpv Tryna İmprove pistinde 01 ve 02 numaralı kapılar"></button>
+<div aria-live="polite"><div class="counter" id="count">01 / 04</div><h3>Yan yana iki kapı</h3><p id="caption">Yeşil çerçeveli 01’den geç. Yanındaki 02’ye dönüp üç katlı kuleye hazırlan.</p><a href="#guide">Pilot rehberine geç ↘</a></div></div></section>
 <section id="guide"><h2>Pilot rehberi</h2>
 <details open><summary>Oyunu nasıl açarım?</summary><p>ZIP dosyasını yazma iznin olan bir klasöre çıkar. VFST FPV Sim 5.2.7.exe dosyasını aç. Python kurulumu gerekmez. Oyun zaten kuruluysa ana menüde <strong>Update 5.2.7</strong> düğmesine bas. Düğme görünmüyorsa <kbd>U</kbd> ile güncellemeyi kontrol et.</p></details>
 <details><summary>Kumanda nasıl atanır?</summary><p>USB kumandanı joystick modunda bağla. Settings → Controller menüsünden cihazını seç. Assign Sticks ile dört ekseni ata ve gaz yönünü kontrol et.</p></details>
@@ -30,12 +41,32 @@ section{padding:76px var(--pad)}h2{font-size:clamp(35px,4.5vw,74px);line-height:
 <details><summary>Kapılara logo nasıl eklenir?</summary><p>Track Editor → Gate logo ile PNG, JPEG veya WebP dosyanı seç. Görsel en fazla 16 megapiksel olabilir. Pistini paylaştığında odadaki pilotlar da küçük logo kopyasını görür.</p></details>
 <details><summary>Arkadaşlarımla nasıl yarışırım?</summary><p>Play online bölümünde bir oda aç ve davet kodunu arkadaşlarına gönder. Kendi pistin için My tracks listesini kullan. Aynı kapı geçiş kurallarıyla yarışmak için tüm pilotlar 5.2.7’ye geçsin. Oda sahibi yarış boyunca çevrimiçi kalmalı.</p></details></section></main>
 <footer><strong>VFST FPV SIM</strong><a href="https://github.com/arifbilgen499-boop/vfst-updates/releases">GitHub Releases ↗</a><a href="#">Başa dön ↑</a></footer>
-<dialog><button>Kapat ×</button><video controls playsinline preload="none" src="speed-park.mp4"></video><img hidden alt=""></dialog>
+<dialog aria-label="VFST FPV Sim medya oynatıcısı">
+<div class="bar"><button data-id="1" aria-pressed="true">Uçuş 01<span>0:59</span></button><button data-id="2" aria-pressed="false">Uçuş 02<span>1:10</span></button><button class="close">Kapat ×</button></div>
+<video hidden controls playsinline preload="none"></video><img hidden alt=""></dialog>
 <script>
-const q=s=>document.querySelector(s), dlg=q('dialog'),film=q('video'),pic=q('#scene');
-const slides=[[pic.src,q('h3').textContent,q('#caption').textContent],['tunnel.png','Tünel girişi','İlk kapıdan sonra tünele gir. Tavan boşluğunu ve genişliği değiştirerek dar geçişler çalış.'],['osd.png','Kendi OSD düzenin','Özel ve Classic fontları arasında geçiş yap. Pil, süre ve pilot adını istediğin yere taşı, üç ayrı yerleşim kaydet.']];
+const q=s=>document.querySelector(s),dlg=q('dialog'),film=q('video'),pic=q('#scene'),zoom=q('dialog img'),tabs=[...dlg.querySelectorAll('[data-id]')];
+const slides=[[pic.src,q('h3').textContent,q('#caption').textContent],
+['tryna-1.jpg','Üç katlı kule','03, 04 ve 05 aynı dikey hatta. Her dönüşte bir üst kapıyı hedefle.'],
+['tryna-2.jpg','Yüksekten alçağa','10 ve 11 üst sırada. 12 ve 13 için irtifa kaybedip alt sıraya geç.'],
+['tryna-7.jpg','Son tırmanış','16’dan alçak geçip 17’ye yüksel. Çıkışta son düzlüğe hizalan.']];
 let n=0;
-document.querySelectorAll('.switches button').forEach((b,i)=>b.onclick=()=>{n=(n+(i?1:2))%3;const [src,title,desc]=slides[n];pic.src=src;pic.alt=title;q('h3').textContent=title;q('#caption').textContent=desc;q('#count').textContent='0'+(n+1)+' / 03'});
-function openMedia(video){const image=q('dialog img');image.hidden=video;film.hidden=!video;image.src=pic.src;image.alt=pic.alt;dlg.showModal();if(video)film.play().catch(()=>{})}
-q('.play').onclick=()=>openMedia(true);q('#zoom').onclick=()=>openMedia(false);q('dialog button').onclick=()=>dlg.close();dlg.onclose=()=>film.pause()
+document.querySelectorAll('.switches button').forEach((b,i)=>b.onclick=()=>{
+ n=(n+(i?1:-1)+slides.length)%slides.length;
+ const [src,title,desc]=slides[n];pic.src=src;pic.alt=title;q('h3').textContent=title;q('#caption').textContent=desc;q('#count').textContent='0'+(n+1)+' / 04'
+});
+function openMedia(video){
+ zoom.hidden=video;film.hidden=!video;tabs.forEach(t=>t.hidden=!video);
+ if(!video){zoom.src=pic.src;zoom.alt=pic.alt}
+ if(!dlg.open)dlg.showModal()
+}
+function play(id){
+ openMedia(true);
+ tabs.forEach(t=>t.setAttribute('aria-pressed',String(t.dataset.id===id)));
+ film.src='flight-'+id+'.mp4';film.play().catch(()=>{})
+}
+tabs.forEach(t=>t.onclick=()=>play(t.dataset.id));
+film.onended=()=>{if(dlg.open&&tabs[0].ariaPressed==='true')play('2')};
+q('.play').onclick=()=>play('1');q('#zoom').onclick=()=>openMedia(false);
+q('.close').onclick=()=>dlg.close();dlg.onclose=()=>{film.pause();film.removeAttribute('src');film.load()}
 </script></html>
