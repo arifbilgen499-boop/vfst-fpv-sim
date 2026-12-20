@@ -21,6 +21,8 @@ dialog{padding:0;width:min(96vw,1200px,calc((95dvh - 64px)*1.77));max-width:96vw
 dialog video,dialog img{display:block;width:100%;max-height:calc(95dvh - 64px);aspect-ratio:16/9;object-fit:contain;background:black}
 [hidden]{display:none!important}
 @media(max-width:560px){.bar button{font-size:14px;padding:10px}.bar span{display:none}.hero .acts{gap:4px}.play{padding:0 6px}}
+ .tracks{display:flex;gap:8px;margin-top:24px;flex-wrap:wrap}.tracks button{font-weight:650;border:1px solid #ffffff50;padding:10px 16px}.tracks [aria-pressed=true]{background:var(--r);color:#101114;border-color:var(--r)}#sim .feature{margin-top:20px}
+@media(max-width:650px){#sim .row{flex-direction:column;align-items:flex-start}.tracks button{font-size:14px;padding:10px 8px}}
 </style>
 <header><a class="brand" href="#" aria-label="VFST FPV Sim"><svg viewBox="0 0 168 48" aria-hidden="true"><path fill="#ff5034" d="M0 3h15l5 26L40 3h17L24 45H10Z"/><path fill="white" d="M58 3h34l-4 11H67l-2 5h18l-4 11H61l-6 15H41ZM95 3h36l-4 11h-23l-2 5h21l-10 26H77l4-11h23l2-5H85ZM134 3h34l-4 11h-10l-12 31h-14l12-31h-10Z"/></svg>FPV SIM</a>
 <nav><a href="#sim">Simülatör</a><a href="#guide">Pilot rehberi</a><a href="https://github.com/arifbilgen499-boop/vfst-updates/releases/tag/v5.2.7">Sürüm notları ↗</a></nav>
@@ -30,9 +32,11 @@ dialog video,dialog img{display:block;width:100%;max-height:calc(95dvh - 64px);a
 <p>Kumandanı bağla, kendi pistini tasarla ve arkadaşlarınla üç tur boyunca en iyi çizgiyi kovala.</p>
 <div class="acts" id="download"><a class="cta" href="https://github.com/arifbilgen499-boop/vfst-updates/releases/download/v5.2.7/VFST-5.2.7-Friends.zip">Windows için indir <b>↓</b></a><button class="play">Uçuşu izle</button></div>
 <small>5.2.7 &nbsp; / &nbsp; WINDOWS x64 &nbsp; / &nbsp; ZIP · 285 MB</small><div class="counter">ARIFPV &nbsp; / &nbsp; TRYNA İMPROVE</div></div>
-<section id="sim"><div class="tag">AriFpv Tryna İmprove</div><div class="row"><h2>Pistten görüntüler</h2><div class="switches"><button aria-label="Önceki">←</button><button aria-label="Sonraki">→</button></div></div>
+<section id="sim"><div class="row"><h2>Pistlerden görüntüler</h2><div class="switches"><button aria-label="Önceki">←</button><button aria-label="Sonraki">→</button></div></div>
+<div class="tracks" role="group" aria-label="Pist seç">
+<button aria-pressed="true">AriFpv Tryna İmprove</button><button aria-pressed="false">Arifpv Training place</button></div>
 <div class="feature"><button id="zoom" aria-label="Görüntüyü büyüt"><img id="scene" src="tryna-5.jpg" alt="AriFpv Tryna İmprove pistinde 01 ve 02 numaralı kapılar"></button>
-<div aria-live="polite"><div class="counter" id="count">01 / 04</div><h3>Yan yana iki kapı</h3><p id="caption">Yeşil çerçeveli 01’den geç. Yanındaki 02’ye dönüp üç katlı kuleye hazırlan.</p><a href="#guide">Pilot rehberine geç ↘</a></div></div></section>
+<div aria-live="polite"><div class="counter" id="count">01 / 08</div><h3>Yan yana iki kapı</h3><p id="caption">Yeşil çerçeveli 01’den geç. Yanındaki 02’ye dönüp üç katlı kuleye hazırlan.</p><a href="#guide">Pilot rehberine geç ↘</a></div></div></section>
 <section id="guide"><h2>Pilot rehberi</h2>
 <details open><summary>Oyunu nasıl açarım?</summary><p>ZIP dosyasını yazma iznin olan bir klasöre çıkar. VFST FPV Sim 5.2.7.exe dosyasını aç. Python kurulumu gerekmez. Oyun zaten kuruluysa ana menüde <strong>Update 5.2.7</strong> düğmesine bas. Düğme görünmüyorsa <kbd>U</kbd> ile güncellemeyi kontrol et.</p></details>
 <details><summary>Kumanda nasıl atanır?</summary><p>USB kumandanı joystick modunda bağla. Settings → Controller menüsünden cihazını seç. Assign Sticks ile dört ekseni ata ve gaz yönünü kontrol et.</p></details>
@@ -49,12 +53,23 @@ const q=s=>document.querySelector(s),dlg=q('dialog'),film=q('video'),pic=q('#sce
 const slides=[[pic.src,q('h3').textContent,q('#caption').textContent],
 ['tryna-1.jpg','Üç katlı kule','03, 04 ve 05 aynı dikey hatta. Her dönüşte bir üst kapıyı hedefle.'],
 ['tryna-2.jpg','Yüksekten alçağa','10 ve 11 üst sırada. 12 ve 13 için irtifa kaybedip alt sıraya geç.'],
-['tryna-7.jpg','Son tırmanış','16’dan alçak geçip 17’ye yüksel. Çıkışta son düzlüğe hizalan.']];
+['tryna-7.jpg','Son tırmanış','16’dan alçak geçip 17’ye yüksel. Çıkışta son düzlüğe hizalan.'],
+['training-0.jpg','Bayrak dönüşleri','01’den gir, 02 ve 03 numaralı bayrakları geniş dönerek 04’e hizalan.'],
+['training-4.jpg','Üçlü kemer','05, 06 ve 07 yan yana. Her geçişten sonra bir sonraki kemere dön.'],
+['training-2.jpg','Duvar boyunca','08’den geçtikten sonra duvara paralel yükselip 09’a yönel.'],
+['training-3.jpg','Son kemer','11 numaralı kemeri geçip yeni tur için başlangıç çizgisine dön.']];
 let n=0;
-document.querySelectorAll('.switches button').forEach((b,i)=>b.onclick=()=>{
- n=(n+(i?1:-1)+slides.length)%slides.length;
- const [src,title,desc]=slides[n];pic.src=src;pic.alt=title;q('h3').textContent=title;q('#caption').textContent=desc;q('#count').textContent='0'+(n+1)+' / 04'
-});
+const tracks=[...document.querySelectorAll('.tracks button')];
+function showSlide(index){
+ n=(index+slides.length)%slides.length;
+ const [src,title,desc]=slides[n],track=Math.floor(n/4);
+ tracks.forEach((t,i)=>t.setAttribute('aria-pressed',String(i===track)));
+ pic.src=src;pic.alt=tracks[track].textContent+' — '+title;
+ q('h3').textContent=title;q('#caption').textContent=desc;
+ q('#count').textContent=String(n+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');
+}
+tracks.forEach((t,i)=>t.onclick=()=>showSlide(4*i));
+document.querySelectorAll('.switches button').forEach((b,i)=>b.onclick=()=>showSlide(n+(i?1:-1)));
 function openMedia(video){
  zoom.hidden=video;film.hidden=!video;tabs.forEach(t=>t.hidden=!video);
  if(!video){zoom.src=pic.src;zoom.alt=pic.alt}
