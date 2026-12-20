@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="tr" data-version="5.2.7">
+<html lang="tr" data-version="5.2.8">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VFST FPV Sim 5.2.7 — Windows için drone yarış simülatörü</title>
-<meta name="description" content="Kendi pistini tasarla, kumandanı bağla ve arkadaşlarınla yarış. VFST FPV Sim 5.2.7 sürümünü Windows için indir.">
+<title>VFST FPV Sim 5.2.8 — Windows için drone yarış simülatörü</title>
+<meta name="description" content="Kendi pistini tasarla, kumandanı bağla ve arkadaşlarınla yarış. VFST FPV Sim 5.2.8 sürümünü Windows için indir.">
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#101114;color:#f5f5f1;font:17px/1.55 'Segoe UI',sans-serif;--r:#ff5034;--pad:max(6vw,(100vw - 1420px)/2)}a{color:inherit;text-decoration:none}button{color:inherit;background:none;font:inherit;cursor:pointer;border:0}button:hover,nav a:hover,footer a:hover{color:var(--r)}header,footer,nav,.row,.acts{display:flex;align-items:center;gap:32px}header,footer,.row{justify-content:space-between}header,footer{padding:18px var(--pad)}header{background:#0a0b0d;font-size:15px;font-weight:650;border-bottom:1px solid #fff2}.brand{display:flex;gap:15px;align-items:center;font:bold italic 18px Arial;white-space:nowrap}svg{width:112px;height:36px}.cta{display:inline-flex;align-items:center;justify-content:center;gap:22px;background:var(--r);color:#0b0b0a;font-weight:800;padding:16px 26px;clip-path:polygon(0 0,100% 0,100% 77%,94% 100%,0 100%)}.cta:hover{background:#fff;color:#111}header .cta{padding:9px 20px}
 .hero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(74px,8vw,140px) var(--pad) 72px;background:#090c14}.hero:before,.hero:after{content:"";position:absolute;inset:0;z-index:-1}.hero:before{background:url(tryna-0.jpg) center 52% /cover;inset:-23% -46% -23% 0}.hero:after{background:linear-gradient(90deg,#090b0fee 3%,#0a0b10f5 31%,transparent 75%),linear-gradient(0deg,#090b10,transparent 34%,transparent 76%,#090b1080)}
@@ -23,22 +23,27 @@ dialog video,dialog img{display:block;width:100%;max-height:calc(95dvh - 64px);a
 @media(max-width:560px){.bar button{font-size:14px;padding:10px}.bar span{display:none}.hero .acts{gap:4px}.play{padding:0 6px}}
  .tracks{display:flex;gap:8px;margin-top:24px;flex-wrap:wrap}.tracks button{font-weight:650;border:1px solid #ffffff50;padding:10px 16px}.tracks [aria-pressed=true]{background:var(--r);color:#101114;border-color:var(--r)}#sim .feature{margin-top:20px}
 @media(max-width:650px){#sim .row{flex-direction:column;align-items:flex-start}.tracks button{font-size:14px;padding:10px 8px}}
+#locale{font-weight:800;padding:8px 10px;border:1px solid #535961}#series{background:linear-gradient(104deg,#11151afc 15%,#11151ade 55%,#12151955),url(training-4.jpg) center 70%/cover;padding-block:58px}#series p{max-width:640px;color:#e0e5eb}#series .tools{display:flex;gap:9px;flex-wrap:wrap;max-width:950px;margin-top:22px}#series a{padding:10px 14px;background:#13161bee;border:1px solid #777e85;font-size:16px;font-weight:650}#series a:hover,#series a:first-child{background:var(--r);color:#101114;border-color:var(--r)}@media(max-width:1040px){nav{display:none}header{gap:9px}.brand{margin-right:auto}}@media(max-width:450px){header .cta{padding:9px}header svg{width:84px}#series a{font-size:14px;padding:9px}}
 </style>
 <header><a class="brand" href="#" aria-label="VFST FPV Sim"><svg viewBox="0 0 168 48" aria-hidden="true"><path fill="#ff5034" d="M0 3h15l5 26L40 3h17L24 45H10Z"/><path fill="white" d="M58 3h34l-4 11H67l-2 5h18l-4 11H61l-6 15H41ZM95 3h36l-4 11h-23l-2 5h21l-10 26H77l4-11h23l2-5H85ZM134 3h34l-4 11h-10l-12 31h-14l12-31h-10Z"/></svg>FPV SIM</a>
-<nav><a href="#sim">Simülatör</a><a href="#guide">Pilot rehberi</a><a id="notes" href="https://github.com/arifbilgen499-boop/vfst-updates/releases/tag/v5.2.7">Sürüm notları ↗</a></nav>
-<a class="cta" href="https://github.com/arifbilgen499-boop/vfst-updates/releases/download/v5.2.7/VFST-FPV-Sim-5.2.7.exe">Oyunu indir ↓</a></header>
+<nav><a href="#series">World Series</a><a href="#sim">Pistler</a><a href="#guide">Pilot rehberi</a><a id="notes" href="https://github.com/arifbilgen499-boop/vfst-updates/releases/tag/v5.2.8">Sürüm notları ↗</a></nav><button id="locale" aria-label="English">EN</button>
+<a class="cta" href="https://github.com/arifbilgen499-boop/vfst-updates/releases/download/v5.2.8/VFST-FPV-Sim-5.2.8.exe">Oyunu indir ↓</a></header>
 <main><div class="hero"><div class="tag">Windows için FPV yarış simülatörü</div>
 <h1>VFST<span>FPV SIM</span></h1>
 <p>Kumandanı bağla, kendi pistini tasarla ve arkadaşlarınla üç tur boyunca en iyi çizgiyi kovala.</p>
-<div class="acts" id="download"><a class="cta" href="https://github.com/arifbilgen499-boop/vfst-updates/releases/download/v5.2.7/VFST-FPV-Sim-5.2.7.exe">Windows için indir <b>↓</b></a><button class="play">Uçuşu izle</button></div>
-<small><span id="release">5.2.7</span> &nbsp; / &nbsp; WINDOWS x64 &nbsp; / &nbsp; EXE · <span id="size">285 MB</span></small><div class="counter">ARIFPV &nbsp; / &nbsp; TRYNA İMPROVE</div></div>
+<div class="acts" id="download"><a class="cta" href="https://github.com/arifbilgen499-boop/vfst-updates/releases/download/v5.2.8/VFST-FPV-Sim-5.2.8.exe">Windows için indir <b>↓</b></a><button class="play">Uçuşu izle</button></div>
+<small><span id="release">5.2.8</span> &nbsp; / &nbsp; WINDOWS x64 &nbsp; / &nbsp; EXE · <span id="size">285 MB</span></small><div class="counter">ARIFPV &nbsp; / &nbsp; TRYNA İMPROVE</div></div>
+<section id="series"><div class="tag">VFST / World Series</div><h2>Haftanın pistine çık.</h2>
+<p>Temiz turunu kaydet, rakibini seç ve iki uçuş çizgisini gate gate karşılaştır. Haftalık derecen 12 haftalık sezon boyunca puan kazandırır.</p>
+<div class="tools"><a href="https://vfst.burgan-bank-6658.chatgpt.site/#cup">World Series</a><a href="https://vfst.burgan-bank-6658.chatgpt.site/#race">Sıralama</a><a href="https://vfst.burgan-bank-6658.chatgpt.site/#tracks">Track Workshop</a><a href="https://vfst.burgan-bank-6658.chatgpt.site/#ghost">Nemesis</a><a href="https://vfst.burgan-bank-6658.chatgpt.site/#room">Live Rooms</a><a href="https://vfst.burgan-bank-6658.chatgpt.site/#garage">Quad Garage</a><a href="https://vfst.burgan-bank-6658.chatgpt.site/#video">Community DVR</a><a href="https://vfst.burgan-bank-6658.chatgpt.site/#pad">Kumanda testi</a><a href="https://vfst.burgan-bank-6658.chatgpt.site/#pilots">Pilotlar</a></div>
+<p class="keys">Oyunu bir kez aç. Ana menüde <b>F5</b> pilot merkezini açar, <b>F6</b> quad ayarlarını ve seçili resmi pistteki en iyi turunu dışa aktarır. <b>F7</b> ile indirilen ayar veya hayalet uçuş dosyasını yükleyebilirsin.</p></section>
 <section id="sim"><div class="row"><h2>Pistlerden görüntüler</h2><div class="switches"><button aria-label="Önceki">←</button><button aria-label="Sonraki">→</button></div></div>
 <div class="tracks" role="group" aria-label="Pist seç">
 <button aria-pressed="true">AriFpv Tryna İmprove</button><button aria-pressed="false">Arifpv Training place</button></div>
 <div class="feature"><button id="zoom" aria-label="Görüntüyü büyüt"><img id="scene" src="tryna-5.jpg" alt="AriFpv Tryna İmprove pistinde 01 ve 02 numaralı gate’ler"></button>
 <div aria-live="polite"><div class="counter" id="count">01 / 08</div><h3>Makarna</h3><p id="caption">Yeşil 01’den geç, takla atıp yanındaki 02’ye aynı yönden gir.</p><a href="#guide">Pilot rehberine geç ↘</a></div></div></section>
 <section id="guide"><h2>Pilot rehberi</h2>
-<details open><summary>Oyunu nasıl açarım?</summary><p>İndirdiğin <strong id="filename">VFST-FPV-Sim-5.2.7.exe</strong> dosyasına çift tıkla. Python kurulumu gerekmez. Oyun zaten kuruluysa ana menüde <strong id="update">Update 5.2.7</strong> düğmesine bas. Düğme görünmüyorsa <kbd>U</kbd> ile güncellemeyi kontrol et.</p></details>
+<details open><summary>Oyunu nasıl açarım?</summary><p>İndirdiğin <strong id="filename">VFST-FPV-Sim-5.2.8.exe</strong> dosyasına çift tıkla. Python kurulumu gerekmez. Oyun zaten kuruluysa ana menüde <strong id="update">Update 5.2.8</strong> düğmesine bas. Düğme görünmüyorsa <kbd>U</kbd> ile güncellemeyi kontrol et.</p></details>
 <details><summary>Kumanda nasıl atanır?</summary><p>USB kumandanı joystick modunda bağla. Settings → Controller menüsünden cihazını seç. Assign Sticks ile dört ekseni ata ve gaz yönünü kontrol et.</p></details>
 <details><summary>Pistler ve gate geçişleri nasıl çalışıyor?</summary><p>Tracks menüsünde <strong>AriFpv Tryna İmprove</strong> ve <strong>Arifpv Training place</strong> pistlerini bulabilirsin. Kendi tasarımların da korunur. Tek bayraklarda gösterilen taraftan 10 metreye kadar geniş dönebilirsin. Gate’lerden yere yakın geçtiğinde de geçiş sayılır.</p></details>
 <details><summary>İkinci katı nasıl kurarım?</summary><p>Track Editor içinde Platform seçip zemine tıkla. Sağ tıkla yerleştirmeyi bitir. Ground gap ile yüksekliği, Tilt ile eğimi ayarla. Duvarı yatay yapmak için 90° seç. Tunnel ve Ramp ile geçişleri kur, Test flight ile dene. Save copy asıl pistini korur.</p></details>
@@ -58,6 +63,31 @@ const slides=[[pic.src,q('h3').textContent,q('#caption').textContent],
 ['training-4.jpg','3’lü makarna','05’ten geç, takla atıp 06’ya aynı yönden gir. Hareketi 07 için tekrarla.'],
 ['training-2.jpg','Ladder','08’den geçtikten sonra duvara paralel yükselip 09’a yönel.'],
 ['training-3.jpg','Son gate','11 numaralı gate’ten geçip yeni tur için başlangıç çizgisine dön.']];
+const english=(new URLSearchParams(location.search).get('lang')||localStorage.vfstLang)==='en';
+q('#locale').onclick=()=>{localStorage.vfstLang=english?'tr':'en';location.search='?lang='+localStorage.vfstLang};
+if(english){
+ document.documentElement.lang='en';
+ document.title=document.title.split(' — ')[0]+' — FPV racing simulator for Windows';
+ q('meta[name=description]').content='Download VFST FPV Sim '+q('#release').textContent+' for Windows, compare your lines and race friends.';
+ const text=(sel,value)=>q(sel).textContent=value;
+ text('#locale','TR');q('#locale').ariaLabel='Türkçe';
+ text('nav a[href="#sim"]','Tracks');text('nav a[href="#guide"]','Pilot guide');text('#notes','Release notes');
+ text('header .cta','Download');text('.hero .tag','FPV racing simulator for Windows');
+ text('.hero p','Connect your radio, design a track and chase the fastest three laps with friends.');
+ text('#download a','Download for Windows');text('.play','Watch flights');text('.hero .counter','ARIFPV / TRYNA IMPROVE');
+ text('#series h2','Race this week’s track.');
+ text('#series p','Record a clean lap, pick a rival and compare your lines gate by gate. Each week earns points toward a 12-week season.');
+ text('#series .keys','Launch the sim once. From Home, F5 opens the pilot hub, F6 exports the current build and your best lap on the selected official track, and F7 loads a build or ghost.');
+ document.querySelectorAll('.tools a').forEach((a,i)=>{a.href=a.href.replace('/#','/?lang=en#');if(i===1)a.textContent='Leaderboard';if(i===7)a.textContent='Radio test';if(i===8)a.textContent='Pilots'});
+ text('#sim h2','On the tracks');text('.feature a','Pilot guide');text('#guide h2','Pilot guide');text('footer a:last-child','Back to top');
+ const titles=['Makarna','Three-level ladder','High to low','Final climb','Flag turns','Triple makarna','Ladder','Final gate'];
+ const captions=['Enter 01 and flip back to approach 02 from the same side.','Climb one level per turn through 03, 04 and 05.','Pass 10 and 11 before dropping to 12 and 13.','Climb from 16 to 17 and line up the final straight.','Round flags 02 and 03 to line up 04.','Flip back after 05 and 06 to enter all three from the same side.','Climb along the wall from 08 to 09.','Return to the start after gate 11.'];
+ slides.forEach((s,i)=>{s[1]=titles[i];s[2]=captions[i]});text('h3',titles[0]);text('#caption',captions[0]);pic.alt=titles[0];
+ q('.tracks').ariaLabel='Select track';q('#zoom').ariaLabel='Enlarge';q('dialog').ariaLabel='Flight viewer';q('.switches button').ariaLabel='Previous';q('.switches button:last-child').ariaLabel='Next';
+ tabs.forEach((b,i)=>b.firstChild.nodeValue='Flight 0'+(i+1));text('.close','Close ×');
+ const faq=[['How do I start?', 'Double-click the downloaded <strong id="filename">'+q('#filename').textContent+'</strong>. Existing pilots can choose <strong id="update">'+q('#update').textContent+'</strong> or press U to check.'],['How do I set up my radio?','Choose USB joystick mode, select Settings → Controller, then Assign Sticks. Check throttle direction.'],['Which tracks are included?','AriFpv Tryna İmprove and Arifpv Training place. Pass on the marked side of single flags, up to 10 m wide.'],['How do I make another floor?','Place a Platform in Track Editor. Use Ground gap and Tilt, then connect sections with Tunnel or Ramp.'],['Can I brand gates?','Use Gate logo to select a PNG, JPEG or WebP up to 16 megapixels. The small logo travels with your shared track.'],['How do we race together?','Host in Play online, share your invite code and stay connected. Everyone should update first.']];
+ document.querySelectorAll('#guide details').forEach((d,i)=>{d.querySelector('summary').textContent=faq[i][0];d.querySelector('p').innerHTML=faq[i][1]})
+}
 let n=0;
 const tracks=[...document.querySelectorAll('.tracks button')];
 function showSlide(index){
