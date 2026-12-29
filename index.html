@@ -127,6 +127,12 @@ h1{letter-spacing:-.014em}h1 span{word-spacing:.04em}
 .hero p{margin:20px 0 0}h1{font-size:20vw;margin-top:18px}
 .hero .tag{font-size:10px;letter-spacing:.03em}
 }
+
+.play:before{text-align:center;flex-shrink:0}.play{color:white}.play:hover,.play:focus-visible{color:#ff7852}
+.bar{flex-wrap:wrap}.bar [data-id]{font-weight:700;min-height:44px;border-bottom:2px solid transparent}.bar [aria-pressed=true]{border-color:var(--o)}
+dialog video{aspect-ratio:16/9;background:#08090b}
+@media(max-width:550px){dialog{padding:8px}.bar{gap:clamp(6px,2.9vw,16px);font-size:clamp(12px,3.5vw,15px);margin-bottom:4px}.bar .close{font-size:13px}.bar button{padding:0}.acts{flex-wrap:wrap}}
+@media(max-width:359px){.play{font-size:12px}.play:before{width:25px;line-height:25px}}
 </style>
 <body id="top"><header><a class="brand" href="#top" aria-label="VFST FPV Sim"><svg viewBox="0 0 168 48" aria-hidden="true"><path fill="#ff5034" d="M0 3h15l5 26L40 3h17L24 45H10Z"/><path fill="white" d="M58 3h34l-4 11H67l-2 5h18l-4 11H61l-6 15H41ZM95 3h36l-4 11h-23l-2 5h21l-10 26H77l4-11h23l2-5H85ZM134 3h34l-4 11h-10l-12 31h-14l12-31h-10Z"/></svg>FPV SIM</a>
 <nav id="nav"><a href="#sim">Pistler</a><a href="#series">World Series</a><a href="#guide">Pilot rehberi</a><a href="#support" data-en="Support">Destek</a></nav><button id="locale" aria-label="English">EN</button>
@@ -136,7 +142,7 @@ h1{letter-spacing:-.014em}h1 span{word-spacing:.04em}
 <div class="tag">Windows için FPV yarış simülatörü</div>
 <h1>VFST<span>FPV SIM</span></h1>
 <p>Kumandanı bağla, kendi pistini tasarla ve arkadaşlarınla üç tur boyunca en iyi çizgiyi kovala.</p>
-<div class="acts" id="download"><a class="cta" href="https://github.com/arifbilgen499-boop/vfst-updates/releases/download/v6.1.3/VFST-FPV-Sim-6.1.3.exe">Windows için indir <b>↓</b></a><button class="play">Uçuşu izle</button></div>
+<div class="acts" id="download"><a class="cta" href="https://github.com/arifbilgen499-boop/vfst-updates/releases/download/v6.1.3/VFST-FPV-Sim-6.1.3.exe">Windows için indir <b>↓</b></a><a class="play" href="#film" aria-haspopup="dialog">Tanıtımı izle</a></div>
 <small><span id="release">6.1.3</span> HD &nbsp; / &nbsp; WINDOWS x64 &nbsp; / &nbsp; EXE · <span id="size">281 MB</span></small></div>
 <section id="sim"><div class="eyebrow" data-en="Track guide">Pist rehberi</div><div class="row"><h2>Pistlerden görüntüler</h2><div class="switches"><button aria-label="Önceki">←</button><button aria-label="Sonraki">→</button></div></div>
 <div class="tracks" role="group" aria-label="Pist seç">
@@ -167,7 +173,7 @@ h1{letter-spacing:-.014em}h1 span{word-spacing:.04em}
 </form></section></main>
 <footer><strong>VFST FPV SIM</strong><a id="notes" href="https://github.com/arifbilgen499-boop/vfst-updates/releases/tag/v6.1.3">Sürüm notları ↗</a><a href="privacy.html" data-en="Privacy">Gizlilik</a><a href="https://github.com/arifbilgen499-boop/vfst-updates/releases">GitHub Releases</a><a href="#top">Başa dön ↑</a></footer>
 <dialog aria-label="VFST FPV Sim medya oynatıcısı">
-<div class="bar"><button data-id="1" aria-pressed="true">Uçuş 01<span>0:59</span></button><button data-id="2" aria-pressed="false">Uçuş 02<span>1:10</span></button><button class="close">Kapat ×</button></div>
+<div class="bar"><button data-id="film" aria-pressed="true">Tanıtım<span>1:12</span></button><button data-id="1" aria-pressed="false">Uçuş 01<span>0:59</span></button><button data-id="2" aria-pressed="false">Uçuş 02<span>1:10</span></button><button class="close">Kapat ×</button></div>
 <video hidden controls playsinline preload="none"></video><img hidden alt=""></dialog>
 <script>
 const q=s=>document.querySelector(s),dlg=q('dialog'),film=q('video'),pic=q('#scene'),zoom=q('dialog img'),tabs=[...dlg.querySelectorAll('[data-id]')];
@@ -192,7 +198,7 @@ if(english){
  text('nav a[href="#sim"]','Tracks');text('nav a[href="#guide"]','Pilot guide');text('#notes','Release notes');
  text('header .cta','Download');text('.hero .tag','FPV racing simulator for Windows');
  text('.hero p','Connect your radio, design a track and chase the fastest three laps with friends.');
- text('#download a','Download for Windows');text('.play','Watch flights');
+ text('#download a','Download for Windows');text('.play','Watch trailer');
  text('#series h2','Race this week’s track.');
  text('#series p','Record a clean lap, pick a rival and compare your lines gate by gate. Each week earns points toward a 12-week season.');
  text('#series .keys','After three Time trial laps, press F6 to open Race Lab. Find where you lost the most time and practice that gate.');
@@ -202,7 +208,7 @@ if(english){
  const captions=['Enter 01 and flip back to approach 02 from the same side.','Climb one level per turn through 03, 04 and 05.','Pass 10 and 11 before dropping to 12 and 13.','Climb from 16 to 17 and line up the final straight.','Round flags 02 and 03 to line up 04.','Flip back after 05 and 06 to enter all three from the same side.','Climb along the wall from 08 to 09.','Return to the start after gate 11.'];
  venues613.forEach(v=>{titles.push(v[3]);captions.push(v[4])});slides.forEach((s,i)=>{s[1]=titles[i];s[2]=captions[i]});text('h3',titles[0]);text('#caption',captions[0]);pic.alt=titles[0];
  q('.tracks').ariaLabel='Select track';q('#zoom').ariaLabel='Enlarge';q('dialog').ariaLabel='Flight viewer';q('.switches button').ariaLabel='Previous';q('.switches button:last-child').ariaLabel='Next';
- tabs.forEach((b,i)=>b.firstChild.nodeValue='Flight 0'+(i+1));text('.close','Close ×');
+ tabs.forEach(b=>b.firstChild.nodeValue=b.dataset.id==='film'?'Trailer':'Flight 0'+b.dataset.id);text('.close','Close ×');
  const faq=[['How do I start?', 'Double-click the downloaded <strong id="filename">'+q('#filename').textContent+'</strong>. Choose your callsign, OSD, controller and DVR quality on first launch. Record up to 1080p at 60 fps. Use Repeat gate (T) to revisit the same gate. All three laps in one continuous video. Use Watch flight (V) and Export DVR (E) to save the MP4 before leaving results. Already installed? Choose Update on the main menu. For HD textures choose Install HD, then Confirm 5.1 GB. Keep 6 GB free and leave the game open while it builds the textures.'],['How do I set up my radio?','Choose USB joystick mode, select Settings → Controller, then Assign Sticks. Check throttle direction.'],['Which tracks are included?','Arifpv Tryna Improve, Arifpv Training Place and Arifpv Training Place 2 and AI Pilot Test Map. New official tracks sync automatically while connected. Your designs stay local. Pass on the marked side of single flags, up to 10 m wide.'],['How do I make another floor?','Place a Platform in Track Editor. Use Ground gap and Tilt, then connect sections with Tunnel or Ramp.'],['Can I brand gates?','Use Gate logo to select a PNG, JPEG or WebP up to 16 megapixels. The small logo travels with your shared track.'],['How do we race together?','Host in Online, share your invite code and stay connected. All pilots should use the same stable version.']];
  document.querySelectorAll('#guide details').forEach((d,i)=>{d.querySelector('summary').textContent=faq[i][0];d.querySelector('p').innerHTML=faq[i][1]})
 }
@@ -248,15 +254,37 @@ function openMedia(video){
  if(!video){zoom.src=pic.src;zoom.alt=pic.alt}
  if(!dlg.open)dlg.showModal()
 }
-function play(id){
+function play(id,start=true){
  openMedia(true);
  tabs.forEach(t=>t.setAttribute('aria-pressed',String(t.dataset.id===id)));
- film.src='flight-'+id+'.mp4';film.play().catch(()=>{})
+ film.pause();
+ film.preload='metadata';
+ if(id==='film')film.poster='vfst-film-cover.jpg';else film.removeAttribute('poster');
+ film.src=id==='film'?'vfst-film.mp4':'flight-'+id+'.mp4';
+ film.setAttribute('aria-label',tabs.find(b=>b.dataset.id===id).firstChild.nodeValue);
+ if(start)film.play().catch(()=>{})
+
 }
 tabs.forEach(t=>t.onclick=()=>play(t.dataset.id));
-film.onended=()=>{if(dlg.open&&tabs[0].ariaPressed==='true')play('2')};
-q('.play').onclick=()=>play('1');q('#zoom').onclick=()=>openMedia(false);
-dlg.addEventListener('keydown',e=>{if(!zoom.hidden&&['ArrowRight','ArrowLeft'].includes(e.key)){showSlide(n+(e.key==='ArrowRight'?1:-1));zoom.src=pic.src;zoom.alt=pic.alt}});q('.close').onclick=()=>dlg.close();dlg.onclose=()=>{film.pause();film.removeAttribute('src');film.load()}
+film.onended=()=>{if(dlg.open&&dlg.querySelector('[data-id="1"][aria-pressed="true"]'))play('2')};
+q('.play').onclick=e=>{
+ if(e.ctrlKey||e.altKey||e.shiftKey||e.metaKey||e.button!==0)return;
+ e.preventDefault();
+ if(location.hash!=='#film')history.pushState(null,'','#film');
+ play('film')
+};
+function routeFilm(){
+ if(location.hash==='#film')play('film',false);
+ else if(dlg.open&&!film.hidden)dlg.close()
+}
+window.addEventListener('hashchange',routeFilm);
+routeFilm();
+q('#zoom').onclick=()=>openMedia(false);
+dlg.addEventListener('keydown',e=>{if(!zoom.hidden&&['ArrowRight','ArrowLeft'].includes(e.key)){showSlide(n+(e.key==='ArrowRight'?1:-1));zoom.src=pic.src;zoom.alt=pic.alt}});q('.close').onclick=()=>dlg.close();dlg.onclose=()=>{
+ if(dlg.open)return;
+ if(location.hash==='#film')history.replaceState(null,'',location.pathname+location.search);
+ film.pause();film.removeAttribute('src');film.removeAttribute('poster');film.preload='none';film.load()
+}
 </script>
 <script>
 (()=>{
