@@ -117,37 +117,186 @@ h1{letter-spacing:-.014em}h1 span{word-spacing:.04em}
 @media(max-width:700px){.hero .tag{letter-spacing:0;text-shadow:0 1px 3px black}.hero p{margin-top:calc(38vw - 45px)}h1{font-size:16.3vw}.hero{padding-top:28px}.hero .tag{font-size:clamp(8px,2.2vw,11px)}.hero .tag:before{width:16px}.hero .tag{gap:7px}}
 @media(max-width:370px){.hero .tag{font-size:7.6px}.hero .tag:before{display:none}.acts{gap:9px}.play{gap:4px}.acts .cta{gap:4px}}
 
-.hero .track-photo{position:absolute;z-index:-2;right:0;top:0;width:71%;height:100%;object-fit:cover;object-position:50% 48%}
-.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#101114 0%,#101114 29%,#101114ed 36%,#10111499 46%,transparent 69%),linear-gradient(0deg,#0c101567,transparent 35%)}
-@media(max-width:1000px){.hero:before{background:linear-gradient(90deg,#101114 30%,#101114eb 41%,transparent 83%)}}
-@media(max-width:700px){
-.hero{padding-top:37px;padding-bottom:0;display:flex;flex-direction:column;background:#101114}
-.hero:before{display:none}
-.hero .track-photo{position:static;order:1;width:100vw;margin:22px 0 0 calc(-1 * var(--pad));height:54vw;object-position:center}
-.hero p{margin:20px 0 0}h1{font-size:20vw;margin-top:18px}
-.hero .tag{font-size:10px;letter-spacing:.03em}
-}
-
 .play:before{text-align:center;flex-shrink:0}.play{color:white}.play:hover,.play:focus-visible{color:#ff7852}
 .bar{flex-wrap:wrap}.bar [data-id]{font-weight:700;min-height:44px;border-bottom:2px solid transparent}.bar [aria-pressed=true]{border-color:var(--o)}
 dialog video{aspect-ratio:16/9;background:#08090b}
 @media(max-width:550px){dialog{padding:8px}.bar{gap:clamp(6px,2.9vw,16px);font-size:clamp(12px,3.5vw,15px);margin-bottom:4px}.bar .close{font-size:13px}.bar button{padding:0}.acts{flex-wrap:wrap}}
 @media(max-width:359px){.play{font-size:12px}.play:before{width:25px;line-height:25px}}
+html{--ink:#101114;--o:#ff572b;--paper:#f4f3ee;--pad:max(6.3vw,(100vw - 1440px)/2);--mono:Consolas,'Courier New',monospace;--cut:clamp(96px,11vw,210px);--head:74px;scroll-padding-top:var(--head)}
+::selection{background:#ff602e;color:black}
+.skip{position:fixed;z-index:12;top:-120px;left:12px;padding:15px;background:white;color:#111}.skip:focus{top:12px}
+header{position:sticky;top:0;z-index:10;height:var(--head);background:#101114fa;gap:clamp(18px,2vw,42px)}
+header .cta,.acts .cta,.solid,.outline{border-radius:0;transition:background .22s,transform .22s}
+.cta:after{content:'';width:18px;height:18px;background:currentColor;clip-path:polygon(44% 0,56% 0,56% 54%,78% 32%,87% 41%,50% 78%,13% 41%,22% 32%,44% 54%,44% 0,0 0,0 88%,100% 88%,100% 100%,0 100%,0 0);transition:transform .2s}
+.cta:hover:after{transform:translateY(2px)}
+#locale,.menu{min-height:40px;min-width:32px}
+#locale{border:0;position:relative}
+#locale:after{content:"";position:absolute;bottom:4px;height:2px;background:var(--o);left:20%;right:20%}
+nav a{position:relative;padding:12px 0}
+nav a:after{content:"";position:absolute;bottom:2px;left:0;right:0;height:2px;transform:scaleX(0);transform-origin:left;background:var(--o);transition:transform .25s}
+nav a:hover:after{transform:none}
+.hero{--edge:42%;position:relative;isolation:isolate;overflow:hidden;min-height:clamp(570px,46vw,800px);display:flex;flex-direction:column;align-items:start;justify-content:center;background:radial-gradient(ellipse at 15% 48%,#21242b 0,#121417 35%,#101114 65%);padding-block:clamp(56px,5.4vw,110px)}
+.media,.stripe{position:absolute;top:0;bottom:0;right:0;left:calc(var(--edge) - var(--cut)*.5);z-index:-2;clip-path:polygon(var(--cut) 0,100% 0,100% 100%,0 100%);background:linear-gradient(#121417,#20232a)}
+.media img,.media video,.media:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:54% center}
+.media video{opacity:0;transition:opacity .42s}.media video.ready{opacity:1}
+.media:after{content:"";pointer-events:none;background:linear-gradient(to top,#07080cd9,transparent 24%),linear-gradient(104deg,#0f111570 7%,transparent 40%)}
+.stripe{pointer-events:none;z-index:-1;left:calc(var(--edge) - var(--cut)*.5 - 18px);width:calc(var(--cut) + 20px);clip-path:polygon(var(--cut) 0,100% 0,20px 100%,0 100%);background:linear-gradient(180deg,#ff582b 0%,#ce3710 62%,#f54511 62%,#ff6833 82%,#141619 82%,#141619 83%,#ff602b 83%,#ff602b 88%,#141619 88%,#141619 89%,#ff602b 89%)}
+.hero:after{content:"";position:absolute;right:calc(100% - var(--edge) + 26px);bottom:-4px;width:26%;height:100%;transform:skew(-13deg);background:linear-gradient(90deg,transparent 5%,#ffffff06 5%,transparent 38%,#ffffff08 38%,#ffffff02 92%,#ffffff0d 92%,transparent);z-index:-3}
+h1{width:clamp(280px,28vw,478px);font-size:clamp(96px,9.66vw,165px);margin:clamp(26px,2.2vw,42px) 0;white-space:nowrap}
+h1 svg{display:block;width:100%;margin-bottom:1px}
+h1 span{line-height:.83;margin:0;font-size:1em;letter-spacing:-.014em;word-spacing:.04em}
+.hero p{font-size:clamp(16px,1.27vw,21px);max-width:min(29vw,450px);color:#d8dbe0;text-wrap:pretty}
+.acts{gap:clamp(16px,1.6vw,32px);margin:26px 0 15px;font-size:clamp(14px,1.09vw,17px)}
+.acts .cta{padding:0 clamp(16px,1.55vw,28px);gap:14px;min-height:54px}
+.play:before{width:36px;line-height:36px;border-color:#ffffffb0;transition:background .2s,color .2s}
+.play:hover:before{background:white;color:#111}.play{gap:10px}
+.preview{display:flex;gap:14px;position:absolute;z-index:2;bottom:clamp(28px,3.5vw,64px);right:var(--pad);align-items:center;--progress:0}
+.preview button{border-radius:50%;background:#0e101670;border:1px solid #ffffffad;display:grid;place-items:center;width:44px;height:44px;color:white}
+.preview button:hover{background:#fff;color:#111}.preview svg{width:20px;fill:currentColor}
+.preview span{font:700 12px var(--mono);text-shadow:0 1px 3px #111;letter-spacing:.07em;text-transform:uppercase}.preview i{display:block;margin-top:6px;background:#ffffff70;height:3px}
+.preview i:after{content:"";display:block;height:100%;background:var(--o);transform:scaleX(var(--progress));transform-origin:left;transition:transform .25s linear}
+#features{position:relative;background:var(--paper);padding-block:clamp(46px,4.3vw,84px) 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);margin-top:26px;border-top:1px solid #b6b7b3;border-bottom:1px solid #b6b7b3;padding-block:clamp(24px,2.6vw,45px);counter-reset:feature}
+article{padding-inline:3vw;position:relative;display:flex;flex-direction:column;align-items:start}
+article+article{border-left:1px solid #c8c8c4}article:first-child{padding-left:0}article:last-child{padding-right:0}
+article svg{width:55px;fill:none;stroke:var(--ink);stroke-width:3.6;transform:skew(-10deg)}
+.hot{stroke:#e74314}
+article h2{font-size:clamp(30px,3.2vw,56px);margin:19px 0 14px}
+article p{font-size:clamp(15px,1.15vw,18px);line-height:1.6;color:#4c5055;text-wrap:pretty;margin-bottom:18px}
+article a,article button{margin-top:auto;display:flex;align-items:center;gap:12px;min-height:40px;font-weight:700;font-size:15px}
+article a:after,article button:after,.tools a:after{content:"↘";font:21px Arial;color:#db380a;transition:transform .24s}
+article button:after{content:"▶";font-size:16px}.tools a:after{content:"↗";color:var(--o)}
+article a:hover:after,article button:hover:after,.tools a:hover:after{transform:translateX(4px)}
+article a:hover,article button:hover,.address:hover,.copy:hover{color:#a32b09}
+.tracks{flex-wrap:wrap;gap:0 clamp(12px,2vw,40px)}.tracks button{font-size:clamp(14px,1.15vw,18px);text-align:left}
+.feature h3{overflow-wrap:break-word}.switches button{width:48px;height:48px}
+#series{background:linear-gradient(106deg,#111316 39%,#17191d 39%,#131519 41%,#1c1f25 41%,#141619 44%,#111316 44%)}
+.tools a{transition:color .2s,padding .2s}.tools a:hover{padding-left:5px;color:#ff794e}
+.keys b{display:inline-block;padding:0 5px;border:1px solid #aaa;color:white}
+details p{max-width:68ch}.bar button{min-height:44px}.bar [aria-pressed=true]{color:#ff8763}
+html:has(dialog[open]){overflow:hidden}
+:focus-visible{outline:3px solid #478dff;outline-offset:4px}
+@media(max-width:1260px){
+html{--pad:4.2vw}nav{gap:18px}.hero{--edge:44%}.hero p{max-width:33vw}.acts .cta{padding-inline:15px}
+}
+@media(max-width:1070px){
+.hero{--edge:46%}.acts{gap:14px;font-size:14px}.acts .cta{gap:8px;padding:0 12px;min-height:48px}
+.play{gap:6px}.play:before{width:30px;line-height:30px;font-size:12px}
+.hero p{max-width:34vw}.hero .tag{font-size:10px}.tracks{display:grid;grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:940px){
+html{--head:64px}.hero{--edge:49%;min-height:550px}
+.hero p{max-width:37vw}.hero .tag{font-size:10px}small{font-size:10px}.grid{gap:0}article{padding-inline:2vw}
+.acts{flex-direction:column;align-items:start;gap:12px;margin:18px 0 12px}.acts .cta{padding:0 18px;gap:12px}
+}
+@media(max-width:700px){
+html{--pad:5.5vw;--head:60px}.brand svg{width:76px}header{gap:12px}header .cta{min-height:37px}
+.hero{padding:0 0 32px;justify-content:start;min-height:0;background:radial-gradient(ellipse at left,#22252a,#101114 76%)}
+.media{position:relative;inset:auto;width:100%;height:clamp(206px,61vw,365px);clip-path:polygon(0 0,100% 0,100% calc(100% - 7vw),0 100%);z-index:1}
+.media:after{background:linear-gradient(0deg,#08090c9e,transparent 42%)}
+.preview{bottom:calc(7vw + 8px);right:5vw;gap:9px}.preview span{font-size:10px}.preview button{width:40px;height:40px}
+.stripe{position:relative;inset:auto;width:100%;height:calc(7vw + 7px);margin-top:calc(-7vw - 1px);clip-path:polygon(0 7vw,100% 0,100% 7px,0 100%);z-index:2;background:linear-gradient(90deg,var(--o) 72%,transparent 72% 73%,var(--o) 73% 76%,transparent 76% 77%,var(--o) 77%);pointer-events:none}
+.hero:after{right:5%;width:45%;z-index:-1}
+.hero>*:not(.stripe,.media){margin-left:var(--pad);margin-right:var(--pad)}
+.hero .tag{margin-top:22px;font-size:clamp(9px,2.5vw,12px);gap:9px}
+h1{width:64vw;font-size:22vw;margin-block:18px 14px}
+.hero p{margin-top:0;max-width:none;font-size:clamp(15px,4.05vw,18px)}
+.acts{flex-direction:row;align-items:center;gap:16px;font-size:14px;margin:20px 0 16px}
+.acts .cta{min-height:49px;gap:7px;padding-inline:12px}
+.grid{grid-template-columns:1fr;padding:0;margin-top:20px}
+.grid article{border-left:none;padding:26px 0 24px 18vw;position:relative}
+.grid article+article{border-top:1px solid #c8c8c4}
+article svg{position:absolute;left:0;width:12vw}article h2{font-size:clamp(30px,7vw,40px);margin:0 0 14px}article p{margin-bottom:8px}
+.tracks{grid-template-columns:repeat(2,1fr);gap:4px 10px}
+.tracks button{font-size:clamp(13px,3.55vw,16px);height:100%;padding:10px 0}
+.switches button{width:42px;height:42px}.row h2{max-width:9em}.row{align-items:center}.switches{margin-bottom:0}
+#series{background:var(--ink)}.bar{gap:10px}
+}
+@media(max-width:380px){
+header{gap:7px}.brand svg{width:67px}.acts{font-size:12px;gap:10px}.acts .cta{padding-inline:9px;gap:5px;min-height:46px}
+.play:before{width:26px;line-height:26px}.play{gap:5px}
+small{font-size:9px}.bar{gap:7px}.bar .close{font-size:12px}.tools a{font-size:13px}.tools a:after{font-size:17px}
+}
+@media(prefers-reduced-motion:no-preference){
+@keyframes lift{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes blade{from{clip-path:polygon(0 0,0 0,0 100%,0 100%)}to{clip-path:polygon(0 0,125% 0,100% 100%,0 100%)}}
+h1{animation:blade .65s cubic-bezier(.16,.77,.3,1) both}
+.hero p,.hero .acts,.hero small,.entered,details[open] p,dialog[open]{animation:lift .52s cubic-bezier(.18,.73,.25,1) both}
+.hero p{animation-delay:.08s}.hero .acts,.hero small{animation-delay:.16s}
+article:nth-child(2){animation-delay:.08s}article:nth-child(3){animation-delay:.16s}
+dialog[open],details[open] p{animation-duration:.22s}
+}
+/* Very wide screens and narrow tablets retain space before the diagonal. */
+@media(min-width:1800px){.hero{--edge:max(42%,calc(var(--pad) + 620px))}}
+@media(min-width:701px) and (max-width:766px){
+.hero small{letter-spacing:0;font-size:10px;word-spacing:-2px}
+.hero{--edge:51%}
+}
+@media(max-width:440px){
+:lang(en).acts{font-size:13px;gap:11px}
+:lang(en).acts .cta{padding-inline:10px;gap:7px}
+}
+@media(max-width:375px){
+:lang(en).acts{font-size:12px;gap:9px}
+:lang(en).acts .cta{padding-inline:8px}
+}
+@media(max-width:355px){
+:lang(en).acts .cta:after{display:none}
+}
+@media(max-width:700px){.hero .tag{font-size:clamp(10px,2.65vw,12px)}.hero .tag:before{display:block;width:16px}}
+.sr-only{position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
 </style>
-<body id="top"><header><a class="brand" href="#top" aria-label="VFST FPV Sim"><svg viewBox="0 0 168 48" aria-hidden="true"><path fill="#ff5034" d="M0 3h15l5 26L40 3h17L24 45H10Z"/><path fill="white" d="M58 3h34l-4 11H67l-2 5h18l-4 11H61l-6 15H41ZM95 3h36l-4 11h-23l-2 5h21l-10 26H77l4-11h23l2-5H85ZM134 3h34l-4 11h-10l-12 31h-14l12-31h-10Z"/></svg>FPV SIM</a>
-<nav id="nav"><a href="#sim">Pistler</a><a href="#series">World Series</a><a href="#guide">Pilot rehberi</a><a href="#support" data-en="Support">Destek</a></nav><button id="locale" aria-label="English">EN</button>
+<body id="top"><a class="skip" href="#download" data-en="Skip to download">İndirmeye geç</a><header><a class="brand" href="#top" aria-label="VFST FPV Sim"><svg viewBox="0 0 168 48" aria-hidden="true"><path fill="#ff5034" d="M0 3h15l5 26L40 3h17L24 45H10Z"/><path fill="white" d="M58 3h34l-4 11H67l-2 5h18l-4 11H61l-6 15H41ZM95 3h36l-4 11h-23l-2 5h21l-10 26H77l4-11h23l2-5H85ZM134 3h34l-4 11h-10l-12 31h-14l12-31h-10Z"/></svg>FPV SIM</a>
+<nav id="nav"><a href="#features" data-en="Features">Özellikler</a><a href="#sim">Pistler</a><a href="#series">World Series</a><a href="#guide">Pilot rehberi</a><a href="#support" data-en="Support">Destek</a></nav><button id="locale" aria-label="English">EN</button>
 <a class="cta" href="https://github.com/arifbilgen499-boop/vfst-updates/releases/download/v6.1.3/VFST-FPV-Sim-6.1.3.exe">Oyunu indir</a><button class="menu" aria-label="Menü" aria-controls="nav" aria-expanded="false">☰</button></header>
+<dialog aria-label="VFST FPV Sim medya oynatıcısı">
+<div class="bar"><button data-id="film" aria-pressed="true">Tanıtım<span>1:12</span></button><button data-id="1" aria-pressed="false">Uçuş 01<span>0:59</span></button><button data-id="2" aria-pressed="false">Uçuş 02<span>1:10</span></button><button class="close">Kapat ×</button></div>
+<video hidden controls playsinline preload="none"></video><img hidden alt=""></dialog>
 <main><div class="hero">
-<img class="track-photo" src="training-4.jpg" alt="" fetchpriority="high">
+
+<div class="media">
+  <img src="vfst-motion.jpg" alt="" fetchpriority="high">
+  <video id="loop" loop muted playsinline aria-hidden="true" preload="none" disablepictureinpicture></video>
+  <div class="preview" hidden><button aria-label="Ön izlemeyi oynat" type="button" aria-controls="loop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4L20 12 6 20Z"/></svg></button>
+    <div><span data-en="In-game footage">Oyun içi görüntü</span><i></i></div>
+  </div>
+</div>
+<div class="stripe" aria-hidden="true"></div>
+
 <div class="tag">Windows için FPV yarış simülatörü</div>
-<h1>VFST<span>FPV SIM</span></h1>
+<h1 aria-label="VFST FPV SIM"><b class="sr-only">VFST </b><svg viewBox="0 0 168 48" aria-hidden="true"><path fill="white" d="M0 3h15l5 26L40 3h17L24 45H10Z"/><path fill="white" d="M58 3h34l-4 11H67l-2 5h18l-4 11H61l-6 15H41ZM95 3h36l-4 11h-23l-2 5h21l-10 26H77l4-11h23l2-5H85ZM134 3h34l-4 11h-10l-12 31h-14l12-31h-10Z"/></svg><span>FPV SIM</span></h1>
 <p>Kumandanı bağla, kendi pistini tasarla ve arkadaşlarınla üç tur boyunca en iyi çizgiyi kovala.</p>
 <div class="acts" id="download"><a class="cta" href="https://github.com/arifbilgen499-boop/vfst-updates/releases/download/v6.1.3/VFST-FPV-Sim-6.1.3.exe">Windows için indir <b>↓</b></a><a class="play" href="#film" aria-haspopup="dialog">Tanıtımı izle</a></div>
 <small><span id="release">6.1.3</span> HD &nbsp; / &nbsp; WINDOWS x64 &nbsp; / &nbsp; EXE · <span id="size">281 MB</span></small></div>
+<section id="features" aria-label="Özellikler">
+  <div class="eyebrow" data-en="Flight features">Uçuş özellikleri</div>
+  <div class="grid">
+    <article>
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M5 41h53M11 41V9h27v32m0-25h14v25M18 34V16h13v18"/><path class="hot" d="M17 9h16M38 23v9"/></svg>
+      <h2 data-en="Build your track">Pistini kur</h2>
+      <p data-en="Stack gates, add a ramp and fly your layout straight from the editor. Use Repeat gate to send pilots through the same gate twice.">Gate’leri üst üste diz, rampa ekle ve editörden çıkmadan uç. Repeat gate ile aynı kapıdan iki kez geç.</p>
+      <a href="#sim" data-en="Explore tracks">Pistleri keşfet</a>
+    </article>
+    <article>
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M11 42L20 6M19 9c12-9 20 7 36 0l-4 18c-16 6-24-9-36 0"/><path class="hot" d="M8 33h-4m36 5H22m22-21-3 10m-11-15-3 10"/></svg>
+      <h2 data-en="Race together">Birlikte yarış</h2>
+      <p data-en="Share a room code with friends or enter the weekly race. Compare your line with a rival’s at every gate.">Oda kodunu arkadaşlarınla paylaş ya da haftanın yarışına katıl. Uçuş çizgini her kapıda rakibininkiyle karşılaştır.</p>
+      <a href="#series" data-en="Go to World Series">World Series’e geç</a>
+    </article>
+    <article>
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M6 19V7h14M44 7h14v12M6 29v12h14m24 0h14V29"/><circle class="hot" cx="32" cy="24" r="9"/></svg>
+      <h2 data-en="Replay your laps">Turlarını izle</h2>
+      <p data-en="Record three laps in a single MP4 at up to 1080p and 60 fps. Replay the run on the results screen or export it.">Üç turu tek videoda 1080p çözünürlükte ve 60 FPS ile kaydet. Sonuç ekranında yeniden izle veya MP4 olarak dışa aktar.</p>
+      <button id="dvr" aria-haspopup="dialog" data-en="Watch DVR footage">DVR kayıtlarını izle</button>
+    </article>
+  </div>
+</section>
+
 <section id="sim"><div class="eyebrow" data-en="Track guide">Pist rehberi</div><div class="row"><h2>Pistlerden görüntüler</h2><div class="switches"><button aria-label="Önceki">←</button><button aria-label="Sonraki">→</button></div></div>
 <div class="tracks" role="group" aria-label="Pist seç">
 <button aria-pressed="true">Arifpv Tryna Improve</button><button aria-pressed="false">Arifpv Training Place</button><button aria-pressed="false">Arifpv Training Place 2</button><button aria-pressed="false">AI Pilot Test Map</button><button aria-pressed="false">Palm House</button><button aria-pressed="false">Apex Garage</button></div>
-<div class="feature"><button id="zoom" aria-label="Görüntüyü büyüt"><img id="scene" src="tryna-5.jpg" alt="Arifpv Tryna Improve pistinde 01 ve 02 numaralı gate’ler"></button>
+<div class="feature"><button id="zoom" aria-label="Görüntüyü büyüt"><img id="scene" loading="lazy" src="tryna-5.jpg" alt="Arifpv Tryna Improve pistinde 01 ve 02 numaralı gate’ler"></button>
 <div aria-live="polite"><div class="counter" id="count">01 / 24</div><h3>Makarna</h3><p id="caption">Yeşil 01’den geç, takla atıp yanındaki 02’ye aynı yönden gir.</p><a href="#guide">Pilot rehberine geç ↘</a></div></div></section>
 
 <section id="series"><div><div class="tag">VFST / World Series</div><h2>Haftanın pistine çık.</h2>
@@ -156,12 +305,12 @@ dialog video{aspect-ratio:16/9;background:#08090b}
 </section>
 <section id="guide"><div><div class="eyebrow" data-en="Getting started">İlk uçuş</div><h2>Pilot rehberi</h2></div><div><details open><summary>Oyunu nasıl açarım?</summary><p>İndirdiğin <strong id="filename">VFST-FPV-Sim-6.1.3.exe</strong> dosyasına çift tıkla. Python kurulumu gerekmez. İlk açılışta pilot adını, OSD’ni, kumandanı ve DVR kaliteni seç. 1080p 60 FPS kaydı artık destekleniyor. Editörde Repeat gate (T) ile aynı gate’i tekrar kullan. Üç tur tek videoda kaydedilir. Sonuç ekranında Watch flight (V) ile izle, çıkmadan Export DVR (E) ile MP4 olarak sakla. Önceki bir sürümü kullanıyorsan ana menüden Update seçeneğine tıkla. HD dokular için Install HD ve ardından Confirm 5.1 GB seç. En az 6 GB boş alan bırak ve işlem bitene kadar oyunu açık tut.</p></details>
 <details><summary>Kumanda nasıl atanır?</summary><p>USB kumandanı joystick modunda bağla. Settings → Controller menüsünden cihazını seç. Assign Sticks ile dört ekseni ata ve gaz yönünü kontrol et.</p></details>
-<details><summary>Pistler ve gate geçişleri nasıl çalışıyor?</summary><p>Tracks menüsünde <strong>Arifpv Tryna Improve</strong>, <strong>Arifpv Training Place</strong> ve <strong>Arifpv Training Place 2</strong> ve <strong>AI Pilot Test Map</strong> pistlerini bulabilirsin. Yeni resmî pistler internete bağlıyken otomatik gelir. Kendi tasarımların bilgisayarında kalır. Tek bayraklarda gösterilen taraftan 10 metreye kadar geniş dönebilirsin. Gate’lerden yere yakın geçtiğinde de geçiş sayılır.</p></details>
+<details><summary>Pistler ve gate geçişleri nasıl çalışıyor?</summary><p>Tracks menüsünde <strong>Arifpv Tryna Improve</strong>, <strong>Arifpv Training Place</strong>, <strong>Arifpv Training Place 2</strong> ve <strong>AI Pilot Test Map</strong> pistlerini bulabilirsin. Yeni resmî pistler internete bağlıyken otomatik gelir. Kendi tasarımların bilgisayarında kalır. Tek bayraklarda gösterilen taraftan 10 metreye kadar geniş dönebilirsin. Gate’lerden yere yakın geçtiğinde de geçiş sayılır.</p></details>
 <details><summary>İkinci katı nasıl kurarım?</summary><p>Track Editor içinde Platform seçip zemine tıkla. Sağ tıkla yerleştirmeyi bitir. Ground gap ile yüksekliği, Tilt ile eğimi ayarla. Duvarı yatay yapmak için 90° seç. Tunnel ve Ramp ile geçişleri kur, Test flight ile dene. Save copy asıl pistini korur.</p></details>
 <details><summary>Gate’lere logo nasıl eklenir?</summary><p>Track Editor → Gate logo ile PNG, JPEG veya WebP dosyanı seç. Görsel en fazla 16 megapiksel olabilir. Pistini paylaştığında odadaki pilotlar da küçük logo kopyasını görür.</p></details>
 <details><summary>Arkadaşlarımla nasıl yarışırım?</summary><p>Online bölümünde bir oda aç ve davet kodunu arkadaşlarına gönder. Kendi pistin için My tracks listesini kullan. Aynı gate geçiş kurallarıyla yarışmak için tüm pilotlar aynı kararlı sürümü kullansın. Oda sahibi yarış boyunca çevrimiçi kalmalı.</p></details></div></section>
 <section id="support"><div>
-<div class="eyebrow">VFST / Support</div><h2 data-en="Pilot support">Pilot desteği</h2>
+<div class="eyebrow">VFST / <span data-en="Support">Destek</span></div><h2 data-en="Pilot support">Pilot desteği</h2>
 <p data-en="Tell us what happened and which track you were flying. You can attach a screenshot or DVR clip in your mail app.">Hangi pistte ne olduğunu anlat. Ekran görüntüsünü veya DVR kaydını e-posta uygulamanda ekleyebilirsin.</p>
 <a class="address" href="mailto:arifbilgen499@gmail.com">arifbilgen499@gmail.com</a>
 </div>
@@ -172,11 +321,9 @@ dialog video{aspect-ratio:16/9;background:#08090b}
 <div class="actions"><button class="solid" data-en="Open Gmail" type="submit">Gmail’de aç</button><button class="outline" data-en="Email app" type="submit" value="app">E-posta uygulaması</button><button class="copy" data-en="Copy address" type="button">Adresi kopyala</button></div><span id="notice" role="status"></span>
 </form></section></main>
 <footer><strong>VFST FPV SIM</strong><a id="notes" href="https://github.com/arifbilgen499-boop/vfst-updates/releases/tag/v6.1.3">Sürüm notları ↗</a><a href="privacy.html" data-en="Privacy">Gizlilik</a><a href="https://github.com/arifbilgen499-boop/vfst-updates/releases">GitHub Releases</a><a href="#top">Başa dön ↑</a></footer>
-<dialog aria-label="VFST FPV Sim medya oynatıcısı">
-<div class="bar"><button data-id="film" aria-pressed="true">Tanıtım<span>1:12</span></button><button data-id="1" aria-pressed="false">Uçuş 01<span>0:59</span></button><button data-id="2" aria-pressed="false">Uçuş 02<span>1:10</span></button><button class="close">Kapat ×</button></div>
-<video hidden controls playsinline preload="none"></video><img hidden alt=""></dialog>
+
 <script>
-const q=s=>document.querySelector(s),dlg=q('dialog'),film=q('video'),pic=q('#scene'),zoom=q('dialog img'),tabs=[...dlg.querySelectorAll('[data-id]')];
+const q=s=>document.querySelector(s),dlg=q('dialog'),film=q('dialog video'),pic=q('#scene'),zoom=q('dialog img'),tabs=[...dlg.querySelectorAll('[data-id]')];
 const venues613=[["training2-2.jpg", "Dörtlü geçiş", "03 ve 04 yan yana. 05 için aynı hattın arkasına geç.", "Side by side", "03 and 04 sit side by side. Look behind them for 05."], ["training2-6.jpg", "Dar dönüş", "06 ve 07 için iki gate arasındaki boşluğu kullan.", "Tight turn", "Use the gap between the gates to line up 06 and 07."], ["training2-9.jpg", "Yükseklik farkı", "08 ve 09 alçakta. 10’a yaklaşırken yüksel.", "Change of height", "Stay low for 08 and 09, then climb for 10."], ["training2-10.jpg", "Dönüş hattı", "Son gate’ten çıkınca tekrar 01’e hizalan.", "Return line", "Line up with 01 as you leave the last gate."], ["aipilot-0.jpg", "15 gate", "En yüksek gate’in merkezi yerden 18,75 metre yukarıda.", "15 gates", "The highest gate sits 18.75 metres above the ground."], ["aipilot-1.jpg", "5 katlı ladder", "01’den başlayıp her dönüşte bir kat yüksel.", "Five-level ladder", "Start at 01 and climb one level on each turn."], ["aipilot-2.jpg", "Üst sıra", "06, 07 ve 08 aynı yükseklikte. Geçişlerde irtifanı koru.", "Top row", "Hold your altitude through 06, 07 and 08."], ["aipilot-3.jpg", "Son üçlü", "13’ten 14’e inerken yön değiştir. 15’i alçaktan geç.", "Final three", "Reverse direction from 13 to 14, then pass low through 15."], ["palm-1.jpg", "Palm House", "Tinywhoop için ev içi serbest uçuş alanı. Görsellerde örnek bir pist var.", "Palm House", "An indoor Tinywhoop venue. The photos show an example layout."], ["palm-2.jpg", "Oda geçişleri", "Editörde ilk gate’i kapının karşısına yerleştirmeyi dene.", "Doorways", "Try placing your first gate opposite the doorway."], ["palm-7.jpg", "Alçak uçuş", "Mobilyaları kullanarak dönüş hattını belirle.", "Low flight", "Use the furniture as reference points for your turns."], ["palm-10.jpg", "Kendi rotan", "Boş evi açıp 30, 40 veya 60 cm genişliğinde gate’ler ekle.", "Your layout", "Open the empty house and add 30, 40 or 60 cm gates."], ["apex-0.jpg", "Apex Garage", "72 × 48 metrelik garajda sekiz otomobilin arasından uç.", "Apex Garage", "Fly between eight cars in a 72 × 48 metre garage."], ["apex-1.jpg", "Boş alan", "Hazır gate yok. İlk gate’i yerleştirmek için Edit layout’u seç.", "Open floor", "There are no preset gates. Choose Edit layout to place the first one."], ["apex-2.jpg", "Slalom", "Kolonlar ve park yerleri arasında bir slalom çiz.", "Slalom", "Build a slalom between the pillars and parking bays."], ["apex-3.jpg", "Test uçuşu", "En az üç gate ekledikten sonra Test flight ile pistini dene.", "Test flight", "Add at least three gates, then choose Test flight to try the course."]];
 const slides=[[pic.src,q('h3').textContent,q('#caption').textContent],
 ['tryna-1.jpg','3 katlı ladder','03, 04 ve 05 üst üste. 03’ten başla ve her dönüşte bir kat yüksel.'],
@@ -187,8 +334,9 @@ const slides=[[pic.src,q('h3').textContent,q('#caption').textContent],
 ['training-2.jpg','Ladder','08’den geçtikten sonra duvara paralel yükselip 09’a yönel.'],
 ['training-3.jpg','Son gate','11 numaralı gate’ten geçip yeni tur için başlangıç çizgisine dön.']];
 slides.push(...venues613.map(v=>v.slice(0,3)));
-const english=(new URLSearchParams(location.search).get('lang')||localStorage.vfstLang)==='en';
-q('#locale').onclick=()=>{localStorage.vfstLang=english?'tr':'en';location.href='?lang='+localStorage.vfstLang+location.hash};
+function readLang(){try{return localStorage.vfstLang}catch{return 'tr'}}
+const english=(new URLSearchParams(location.search).get('lang')||readLang())==='en';
+q('#locale').onclick=()=>{const language=english?'tr':'en';try{localStorage.vfstLang=language}catch{};const url=new URL(location.href);url.searchParams.set('lang',language);location.href=url.href};
 if(english){
  document.documentElement.lang='en';
  document.title=document.title.split(' — ')[0]+' — FPV racing simulator for Windows';
@@ -201,7 +349,7 @@ if(english){
  text('#download a','Download for Windows');text('.play','Watch trailer');
  text('#series h2','Race this week’s track.');
  text('#series p','Record a clean lap, pick a rival and compare your lines gate by gate. Each week earns points toward a 12-week season.');
- text('#series .keys','After three Time trial laps, press F6 to open Race Lab. Find where you lost the most time and practice that gate.');
+ q('#series .keys').innerHTML='After three Time trial laps, press <b>F6</b> to open Race Lab. Find where you lost the most time and practice that gate.';
  document.querySelectorAll('.tools a').forEach((a,i)=>{a.href=a.href.replace('/#','/?lang=en#');if(i===1)a.textContent='Leaderboard';if(i===7)a.textContent='Radio test';if(i===8)a.textContent='Pilots'});
  text('#sim h2','On the tracks');text('.feature a','Pilot guide');text('#guide h2','Pilot guide');text('footer a:last-child','Back to top');
  const titles=['Makarna','Three-level ladder','High to low','Final climb','Flag turns','Triple makarna','Ladder','Final gate'];
@@ -209,7 +357,7 @@ if(english){
  venues613.forEach(v=>{titles.push(v[3]);captions.push(v[4])});slides.forEach((s,i)=>{s[1]=titles[i];s[2]=captions[i]});text('h3',titles[0]);text('#caption',captions[0]);pic.alt=titles[0];
  q('.tracks').ariaLabel='Select track';q('#zoom').ariaLabel='Enlarge';q('dialog').ariaLabel='Flight viewer';q('.switches button').ariaLabel='Previous';q('.switches button:last-child').ariaLabel='Next';
  tabs.forEach(b=>b.firstChild.nodeValue=b.dataset.id==='film'?'Trailer':'Flight 0'+b.dataset.id);text('.close','Close ×');
- const faq=[['How do I start?', 'Double-click the downloaded <strong id="filename">'+q('#filename').textContent+'</strong>. Choose your callsign, OSD, controller and DVR quality on first launch. Record up to 1080p at 60 fps. Use Repeat gate (T) to revisit the same gate. All three laps in one continuous video. Use Watch flight (V) and Export DVR (E) to save the MP4 before leaving results. Already installed? Choose Update on the main menu. For HD textures choose Install HD, then Confirm 5.1 GB. Keep 6 GB free and leave the game open while it builds the textures.'],['How do I set up my radio?','Choose USB joystick mode, select Settings → Controller, then Assign Sticks. Check throttle direction.'],['Which tracks are included?','Arifpv Tryna Improve, Arifpv Training Place and Arifpv Training Place 2 and AI Pilot Test Map. New official tracks sync automatically while connected. Your designs stay local. Pass on the marked side of single flags, up to 10 m wide.'],['How do I make another floor?','Place a Platform in Track Editor. Use Ground gap and Tilt, then connect sections with Tunnel or Ramp.'],['Can I brand gates?','Use Gate logo to select a PNG, JPEG or WebP up to 16 megapixels. The small logo travels with your shared track.'],['How do we race together?','Host in Online, share your invite code and stay connected. All pilots should use the same stable version.']];
+ const faq=[['How do I start?', 'Double-click the downloaded <strong id="filename">'+q('#filename').textContent+'</strong>. No Python installation is required. Choose your callsign, OSD, controller and DVR quality on first launch. Record up to 1080p at 60 fps. Use Repeat gate (T) in the editor to revisit the same gate. All three laps are recorded in one continuous video. Use Watch flight (V) and Export DVR (E) to save the MP4 before leaving results. Already installed? Choose Update on the main menu. For HD textures choose Install HD, then Confirm 5.1 GB. Keep 6 GB free and leave the game open while it builds the textures.'],['How do I set up my radio?','Choose USB joystick mode, select Settings → Controller, then Assign Sticks. Check throttle direction.'],['Which tracks are included?','Arifpv Tryna Improve, Arifpv Training Place, Arifpv Training Place 2 and AI Pilot Test Map. New official tracks sync automatically while connected. Your designs stay local. Pass on the marked side of single flags, up to 10 m wide. Passing through a gate close to the ground also counts.'],['How do I make another floor?','Choose Platform in Track Editor, click the ground and right-click to finish placing it. Use Ground gap to change height and Tilt to adjust the angle. A 90° tilt turns a wall into a floor. Connect sections with Tunnel or Ramp, then choose Test flight. Save copy preserves your original track.'],['Can I brand gates?','In Track Editor, use Gate logo to select a PNG, JPEG or WebP up to 16 megapixels. The small logo travels with your shared track.'],['How do we race together?','Host in Online, share your invite code and stay connected. Pick a custom track from My tracks. All pilots should use the same stable version.']];
  document.querySelectorAll('#guide details').forEach((d,i)=>{d.querySelector('summary').textContent=faq[i][0];d.querySelector('p').innerHTML=faq[i][1]})
 }
 
@@ -222,7 +370,7 @@ const menu=q('.menu'),nav=q('nav')
 function toggleMenu(on){nav.classList.toggle('open',on);menu.setAttribute('aria-expanded',String(on));menu.textContent=on?'×':'☰'}
 menu.onclick=()=>toggleMenu(!nav.classList.contains('open'))
 nav.onclick=()=>toggleMenu(false)
-document.addEventListener('keydown',e=>{if(e.key==='Escape')toggleMenu(false)})
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){toggleMenu(false);menu.focus()}})
 const address=q('.address').textContent,notice=q('#notice'),msg=q('#message')
 msg.oninput=()=>{msg.setCustomValidity('');notice.textContent=''}
 q('#help').onsubmit=e=>{
@@ -243,7 +391,7 @@ function showSlide(index){
  n=(index+slides.length)%slides.length;
  const [src,title,desc]=slides[n],track=Math.floor(n/4);
  tracks.forEach((t,i)=>t.setAttribute('aria-pressed',String(i===track)));
- pic.src=src;pic.alt=tracks[track].textContent+' — '+title;
+ pic.src=src;if(!matchMedia('(prefers-reduced-motion: reduce)').matches)pic.animate?.([{opacity:.52,transform:'scale(1.025)'},{opacity:1,transform:'scale(1)'}],{duration:330,easing:'ease-out'});pic.alt=tracks[track].textContent+' — '+title;
  q('h3').textContent=title;q('#caption').textContent=desc;
  q('#count').textContent=String(n+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');
 }
@@ -252,7 +400,7 @@ document.querySelectorAll('.switches button').forEach((b,i)=>b.onclick=()=>showS
 function openMedia(video){
  zoom.hidden=video;film.hidden=!video;tabs.forEach(t=>t.hidden=!video);
  if(!video){zoom.src=pic.src;zoom.alt=pic.alt}
- if(!dlg.open)dlg.showModal()
+ if(!dlg.open)dlg.showModal();q('#loop').pause()
 }
 function play(id,start=true){
  openMedia(true);
@@ -283,8 +431,51 @@ q('#zoom').onclick=()=>openMedia(false);
 dlg.addEventListener('keydown',e=>{if(!zoom.hidden&&['ArrowRight','ArrowLeft'].includes(e.key)){showSlide(n+(e.key==='ArrowRight'?1:-1));zoom.src=pic.src;zoom.alt=pic.alt}});q('.close').onclick=()=>dlg.close();dlg.onclose=()=>{
  if(dlg.open)return;
  if(location.hash==='#film')history.replaceState(null,'',location.pathname+location.search);
- film.pause();film.removeAttribute('src');film.removeAttribute('poster');film.preload='none';film.load()
+ film.pause();film.removeAttribute('src');film.removeAttribute('poster');film.preload='none';film.load();resumeLoop()
 }
+
+q('#dvr').onclick=()=>play('1');
+if(english)q('#features').setAttribute('aria-label','Features');
+const loop=q('#loop'), preview=q('.preview'), toggle=q('.preview button');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+const small=matchMedia('(max-width: 700px)');
+const connection=navigator.connection;
+const autoAllowed=()=>!reduce.matches&&!small.matches&&!connection?.saveData&&!/2g|3g/.test(connection?.effectiveType);
+let wanted=autoAllowed(),visible=false;
+function indicate(on){
+  const label=english?(on?'Pause preview':'Play preview'):(on?'Ön izlemeyi duraklat':'Ön izlemeyi oynat');
+  toggle.setAttribute('aria-label',label);
+  toggle.title=label;
+  toggle.querySelector('path').setAttribute('d',on?'M5 4h5v16H5zM14 4h5v16h-5z':'M6 4L20 12 6 20Z');
+}
+function resumeLoop(){
+  if(!wanted||!visible||document.hidden||dlg.open){loop.pause();return}
+  if(!loop.hasAttribute('src'))loop.src='vfst-motion.mp4';
+  loop.muted=true;
+  loop.play().catch(e=>{if(e.name!=='AbortError'){wanted=false;indicate(false)}});
+}
+loop.onplaying=()=>{loop.classList.add('ready');indicate(true)};
+loop.onpause=()=>indicate(false);
+loop.ontimeupdate=()=>preview.style.setProperty('--progress',loop.currentTime/loop.duration||0);
+loop.onerror=()=>{wanted=false;preview.hidden=true;loop.classList.remove('ready')};
+toggle.onclick=()=>{wanted=loop.paused;visible=true;resumeLoop()};
+document.addEventListener('visibilitychange',resumeLoop);
+for(const setting of [reduce,small,connection])setting?.addEventListener?.('change',()=>{
+  if(!autoAllowed()){wanted=false;resumeLoop()}
+});
+indicate(false);
+preview.hidden=false;
+if('IntersectionObserver' in window){
+  new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;resumeLoop()},{threshold:.05}).observe(loop);
+  const reveal=new IntersectionObserver(entries=>entries.forEach(e=>{
+    if(e.isIntersecting){e.target.classList.add('entered');reveal.unobserve(e.target)}
+  }),{threshold:.1});
+  document.querySelectorAll('article,section>.eyebrow,.row,.tools,#guide h2,#support h2,#series h2').forEach(el=>reveal.observe(el));
+}else{visible=true;resumeLoop()}
+document.addEventListener('click',event=>{if(!event.target.closest('header')&&nav.classList.contains('open'))toggleMenu(false)});
+nav.addEventListener('focusout',event=>{if(event.relatedTarget&&!nav.contains(event.relatedTarget)&&event.relatedTarget!==menu)toggleMenu(false)});
+menu.addEventListener('click',()=>{if(nav.classList.contains('open'))q('nav a').focus()});
+
 </script>
 <script>
 (()=>{
